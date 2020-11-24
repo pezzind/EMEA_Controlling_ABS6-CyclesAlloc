@@ -1,0 +1,27 @@
+Opening file 'C:\Users\uipath_20\AppData\Local\Temp\FlashBackTemp\Recordings\uipath_20-30-07-2020-04-22.fbr'...
+File 'binary.dat', start sector 3, size 0
+File 'bootsector.sys', start sector 0, size 0
+File 'catalog.sys', start sector 1, size 4
+File 'cursors.dat', start sector 5, size 0
+File 'events.dat', start sector 4, size 0
+File 'frames.dat', start sector 6, size 2252
+File 'keyframes.dat', start sector 9, size 0
+Files sectors tables have been created:
+File 'binary.dat' has 12702 sectors
+File 'cursors.dat' has 120 sectors
+File 'events.dat' has 339 sectors
+File 'frames.dat' has 3 sectors
+File 'keyframes.dat' has 1201 sectors
+Destination FBR file has been created.
+Some files have knwon sectors and we can try to recover these files:
+Trying to recover 'binary.dat'...
+1 blocks have been recovered.
+Trying to recover 'cursors.dat'...
+2 blocks have been recovered.
+Trying to recover 'events.dat'...
+1 blocks have been recovered.
+Trying to recover 'frames.dat'...
+2 blocks have been recovered.
+Trying to recover 'keyframes.dat'...
+30 blocks have been recovered.
+5 files have been recovered.
