@@ -55,7 +55,6 @@
       <AssemblyReference>UiPath.Excel</AssemblyReference>
       <AssemblyReference>UiPath.Mail</AssemblyReference>
       <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
-      <AssemblyReference>System.Runtime.WindowsRuntime</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence sap:VirtualizedContainerService.HintSize="534.4,930.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
@@ -100,7 +99,7 @@
             <InArgument x:TypeArguments="s:DateTime">[datetime.Now]</InArgument>
           </Assign.Value>
         </Assign>
-        <If Condition="[DateTime2.Subtract(datetime1).Hours = 1]" sap:VirtualizedContainerService.HintSize="464,209.6" sap2010:WorkflowViewState.IdRef="If_1">
+        <If Condition="[DateTime2.Subtract(datetime1).Hours = in_Timetowait]" sap:VirtualizedContainerService.HintSize="464,209.6" sap2010:WorkflowViewState.IdRef="If_1">
           <If.Then>
             <Throw Exception="[new exception(&quot;The element not exist or not load&quot;)]" sap:VirtualizedContainerService.HintSize="200,22.4" sap2010:WorkflowViewState.IdRef="Throw_1" />
           </If.Then>

@@ -5,7 +5,7 @@
   <mva:VisualBasic.Settings>
     <x:Null />
   </mva:VisualBasic.Settings>
-  <sap:VirtualizedContainerService.HintSize>842.4,836</sap:VirtualizedContainerService.HintSize>
+  <sap:VirtualizedContainerService.HintSize>842.4,928</sap:VirtualizedContainerService.HintSize>
   <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
@@ -92,7 +92,7 @@
       <AssemblyReference>System.Runtime.WindowsRuntime</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Flowchart DisplayName="Compile Second Transactions Fields" sap:VirtualizedContainerService.HintSize="802.4,756" sap2010:WorkflowViewState.IdRef="Flowchart_2">
+  <Flowchart DisplayName="Compile Second Transactions Fields" sap:VirtualizedContainerService.HintSize="801.6,768" sap2010:WorkflowViewState.IdRef="Flowchart_2">
     <Flowchart.Variables>
       <Variable x:TypeArguments="x:Boolean" Name="DocDateExist" />
       <Variable x:TypeArguments="x:Int32" Name="checkagain" />
@@ -102,9 +102,9 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         <av:Point x:Key="ShapeLocation">270,2.5</av:Point>
         <av:Size x:Key="ShapeSize">60,75.2</av:Size>
-        <x:Double x:Key="Width">788</x:Double>
+        <x:Double x:Key="Width">787.2</x:Double>
         <av:PointCollection x:Key="ConnectorLocation">300,77.5 300,127.5</av:PointCollection>
-        <x:Double x:Key="Height">719.5</x:Double>
+        <x:Double x:Key="Height">731.3</x:Double>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <Flowchart.StartNode>
@@ -113,7 +113,7 @@
     <FlowStep x:Name="__ReferenceID0">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-          <av:Point x:Key="ShapeLocation">310,429</av:Point>
+          <av:Point x:Key="ShapeLocation">500,499</av:Point>
           <av:Size x:Key="ShapeSize">200,22.4</av:Size>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
@@ -132,7 +132,7 @@
           <av:Point x:Key="ShapeLocation">530.5,340</av:Point>
           <av:Size x:Key="ShapeSize">88,87.2</av:Size>
           <av:PointCollection x:Key="FalseConnector">618.5,383.5 783.5,383.5 783.5,153 400,153</av:PointCollection>
-          <av:PointCollection x:Key="TrueConnector">530.5,383.5 410,383.5 410,429</av:PointCollection>
+          <av:PointCollection x:Key="TrueConnector">530.5,383.6 510,383.6 510,469 600,469 600,499</av:PointCollection>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <FlowDecision.False>
@@ -155,23 +155,23 @@
             </sap:WorkflowViewStateService.ViewState>
           </ui:UiElementExists>
           <FlowStep.Next>
-            <FlowDecision x:Name="__ReferenceID4" Condition="[DocDateExist]" DisplayName="Doc. Datew Exist?" sap:VirtualizedContainerService.HintSize="100,87.2" sap2010:WorkflowViewState.IdRef="FlowDecision_2">
+            <FlowDecision x:Name="__ReferenceID4" Condition="[DocDateExist]" DisplayName="Doc. Datew Exist?" sap:VirtualizedContainerService.HintSize="98.4,87.2" sap2010:WorkflowViewState.IdRef="FlowDecision_2">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   <av:Point x:Key="ShapeLocation">238,216.5</av:Point>
-                  <av:Size x:Key="ShapeSize">100,87.2</av:Size>
-                  <av:PointCollection x:Key="FalseConnector">338,260.1 368,260.1 368,260 449,260</av:PointCollection>
-                  <av:PointCollection x:Key="TrueConnector">238,260 100,260 100,294.5</av:PointCollection>
+                  <av:Size x:Key="ShapeSize">98.4,87.2</av:Size>
+                  <av:PointCollection x:Key="FalseConnector">336.4,260.1 366.4,260.1 366.4,260 449,260</av:PointCollection>
+                  <av:PointCollection x:Key="TrueConnector">238,260.1 100,260.1 100,324.5</av:PointCollection>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
               <FlowDecision.True>
                 <FlowStep x:Name="__ReferenceID5">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                      <av:Point x:Key="ShapeLocation">0,294.5</av:Point>
+                      <av:Point x:Key="ShapeLocation">0,324.5</av:Point>
                       <av:Size x:Key="ShapeSize">200,52.8</av:Size>
-                      <av:PointCollection x:Key="ConnectorLocation">100,347.3 100,385.5</av:PointCollection>
+                      <av:PointCollection x:Key="ConnectorLocation">200,350.9 250,350.9</av:PointCollection>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                   <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Doc. Date" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_1" SendWindowMessages="False" SimulateType="False" Text="[New datetime(now.Date.Year, now.Date.Month,1).AddDays(-1).ToString(&quot;dd.MM.yyyy&quot;)]">
@@ -185,36 +185,33 @@
                     </sap:WorkflowViewStateService.ViewState>
                   </ui:TypeInto>
                   <FlowStep.Next>
-                    <FlowStep x:Name="__ReferenceID6">
+                    <FlowStep x:Name="__ReferenceID10">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                          <av:Point x:Key="ShapeLocation">0,385.5</av:Point>
+                          <av:Point x:Key="ShapeLocation">250,324.5</av:Point>
                           <av:Size x:Key="ShapeSize">200,52.8</av:Size>
-                          <av:PointCollection x:Key="ConnectorLocation">100,438.3 100,476.5</av:PointCollection>
+                          <av:PointCollection x:Key="ConnectorLocation">350,377.3 350,390.012825160789 100,390.012825160789 100,415.5</av:PointCollection>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Postage Date" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_2" SendWindowMessages="False" SimulateType="False" Text="[New datetime(now.Date.Year, now.Date.Month,1).AddDays(-1).ToString(&quot;dd.MM.yyyy&quot;)]">
-                        <ui:TypeInto.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="7e89310029a01a303e908954b1dd7471" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/subSUBHEADER:SAPLK23F1:2000/tabsTABS/tabpTAB1/ssubSUBTABHEAD:SAPLK23F1:2100/ctxtCOHEADER-BUDAT' /&gt;" WaitForReady="INTERACTIVE" />
-                        </ui:TypeInto.Target>
+                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Doc. Date: &quot;+New datetime(now.Date.Year, now.Date.Month,1).AddDays(-1).ToString(&quot;dd.MM.yyyy&quot;)]">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                      </ui:TypeInto>
+                      </ui:LogMessage>
                       <FlowStep.Next>
-                        <FlowStep x:Name="__ReferenceID7">
+                        <FlowStep x:Name="__ReferenceID6">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                              <av:Point x:Key="ShapeLocation">0,476.5</av:Point>
+                              <av:Point x:Key="ShapeLocation">0,415.5</av:Point>
                               <av:Size x:Key="ShapeSize">200,52.8</av:Size>
-                              <av:PointCollection x:Key="ConnectorLocation">100,529.3 100,567.5</av:PointCollection>
+                              <av:PointCollection x:Key="ConnectorLocation">200,441.9 250,441.9</av:PointCollection>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Doc. Text" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_3" SendWindowMessages="False" SimulateType="False" Text="[&quot;MANUAL_&quot;+ in_Variant+&quot;_&quot;+ date.Now.ToString(&quot;MMyyyy&quot;)]">
+                          <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Postage Date" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_2" SendWindowMessages="False" SimulateType="False" Text="[New datetime(now.Date.Year, now.Date.Month,1).AddDays(-1).ToString(&quot;dd.MM.yyyy&quot;)]">
                             <ui:TypeInto.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="2a590281d2c152e490855028adeaab7c" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/subSUBHEADER:SAPLK23F1:2000/tabsTABS/tabpTAB1/ssubSUBTABHEAD:SAPLK23F1:2100/txtCOHEADER-BLTXT' /&gt;" WaitForReady="INTERACTIVE" />
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="7e89310029a01a303e908954b1dd7471" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/subSUBHEADER:SAPLK23F1:2000/tabsTABS/tabpTAB1/ssubSUBTABHEAD:SAPLK23F1:2100/ctxtCOHEADER-BUDAT' /&gt;" WaitForReady="INTERACTIVE" />
                             </ui:TypeInto.Target>
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -223,43 +220,118 @@
                             </sap:WorkflowViewStateService.ViewState>
                           </ui:TypeInto>
                           <FlowStep.Next>
-                            <FlowStep x:Name="__ReferenceID8">
+                            <FlowStep x:Name="__ReferenceID11">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                  <av:Point x:Key="ShapeLocation">0,567.5</av:Point>
+                                  <av:Point x:Key="ShapeLocation">250,415.5</av:Point>
                                   <av:Size x:Key="ShapeSize">200,52.8</av:Size>
-                                  <av:PointCollection x:Key="ConnectorLocation">100,620.3 100,648.5</av:PointCollection>
+                                  <av:PointCollection x:Key="ConnectorLocation">350,468.3 350,487.722058770243 100,487.722058770243 100,506.5</av:PointCollection>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Period" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_4" SendWindowMessages="False" SimulateType="False" Text="[system.DateTime.Now.AddMonths(-1).Month.ToString]">
-                                <ui:TypeInto.Target>
-                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="5dfcfb05f3239d8ca57b160fd4571b3a" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/subSUBHEADER:SAPLK23F1:2000/tabsTABS/tabpTAB1/ssubSUBTABHEAD:SAPLK23F1:2100/ctxtCOHEADER-PERIO' /&gt;" WaitForReady="INTERACTIVE" />
-                                </ui:TypeInto.Target>
+                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Postage Date: &quot;+New datetime(now.Date.Year, now.Date.Month,1).AddDays(-1).ToString(&quot;dd.MM.yyyy&quot;)]">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
-                              </ui:TypeInto>
+                              </ui:LogMessage>
                               <FlowStep.Next>
-                                <FlowStep x:Name="__ReferenceID9">
+                                <FlowStep x:Name="__ReferenceID7">
                                   <sap:WorkflowViewStateService.ViewState>
                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                      <av:Point x:Key="ShapeLocation">0,648.5</av:Point>
+                                      <av:Point x:Key="ShapeLocation">0,506.5</av:Point>
                                       <av:Size x:Key="ShapeSize">200,52.8</av:Size>
+                                      <av:PointCollection x:Key="ConnectorLocation">200,532.9 250,532.9</av:PointCollection>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
-                                  <ui:SelectItem ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Select Item Input Type" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="SelectItem_1" Item="List Entry">
-                                    <ui:SelectItem.Items>
-                                      <scg:List x:TypeArguments="x:String" Capacity="4">
-                                        <x:String>List Entry</x:String>
-                                        <x:String>Individual Entry</x:String>
-                                      </scg:List>
-                                    </ui:SelectItem.Items>
-                                    <ui:SelectItem.Target>
-                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="6567755786e4b3cf422b2664681430af" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/cmbRK23F-STATUS' /&gt;" WaitForReady="INTERACTIVE" />
-                                    </ui:SelectItem.Target>
-                                  </ui:SelectItem>
+                                  <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Doc. Text" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_3" SendWindowMessages="False" SimulateType="False" Text="[&quot;MANUAL_&quot;+ in_Variant+&quot;_&quot;+ date.Now.ToString(&quot;MMyyyy&quot;)]">
+                                    <ui:TypeInto.Target>
+                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="2a590281d2c152e490855028adeaab7c" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/subSUBHEADER:SAPLK23F1:2000/tabsTABS/tabpTAB1/ssubSUBTABHEAD:SAPLK23F1:2100/txtCOHEADER-BLTXT' /&gt;" WaitForReady="INTERACTIVE" />
+                                    </ui:TypeInto.Target>
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </ui:TypeInto>
+                                  <FlowStep.Next>
+                                    <FlowStep x:Name="__ReferenceID12">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <av:Point x:Key="ShapeLocation">250,506.5</av:Point>
+                                          <av:Size x:Key="ShapeSize">200,52.8</av:Size>
+                                          <av:PointCollection x:Key="ConnectorLocation">350,559.3 350,573.645557392845 100,573.645557392845 100,597.5</av:PointCollection>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Doc. Text: &quot;+&quot;MANUAL_&quot;+ in_Variant+&quot;_&quot;+ date.Now.ToString(&quot;MMyyyy&quot;)]">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ui:LogMessage>
+                                      <FlowStep.Next>
+                                        <FlowStep x:Name="__ReferenceID8">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <av:Point x:Key="ShapeLocation">0,597.5</av:Point>
+                                              <av:Size x:Key="ShapeSize">200,52.8</av:Size>
+                                              <av:PointCollection x:Key="ConnectorLocation">200,623.9 250,623.9</av:PointCollection>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type Into Period" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_4" SendWindowMessages="False" SimulateType="False" Text="[system.DateTime.Now.AddMonths(-1).Month.ToString]">
+                                            <ui:TypeInto.Target>
+                                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="5dfcfb05f3239d8ca57b160fd4571b3a" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/subSUBHEADER:SAPLK23F1:2000/tabsTABS/tabpTAB1/ssubSUBTABHEAD:SAPLK23F1:2100/ctxtCOHEADER-PERIO' /&gt;" WaitForReady="INTERACTIVE" />
+                                            </ui:TypeInto.Target>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                          </ui:TypeInto>
+                                          <FlowStep.Next>
+                                            <FlowStep x:Name="__ReferenceID13">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <av:Point x:Key="ShapeLocation">250,597.5</av:Point>
+                                                  <av:Size x:Key="ShapeSize">200,52.8</av:Size>
+                                                  <av:PointCollection x:Key="ConnectorLocation">350,650.3 350,663.380542831155 100,663.380542831155 100,678.5</av:PointCollection>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Period: &quot;+system.DateTime.Now.AddMonths(-1).Month.ToString]">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </ui:LogMessage>
+                                              <FlowStep.Next>
+                                                <FlowStep x:Name="__ReferenceID9">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <av:Point x:Key="ShapeLocation">0,678.5</av:Point>
+                                                      <av:Size x:Key="ShapeSize">200,52.8</av:Size>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <ui:SelectItem ContinueOnError="{x:Null}" DelayAfter="{x:Null}" DelayBefore="{x:Null}" DisplayName="Select Item Input Type" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="SelectItem_1" Item="List Entry">
+                                                    <ui:SelectItem.Items>
+                                                      <scg:List x:TypeArguments="x:String" Capacity="4">
+                                                        <x:String>List Entry</x:String>
+                                                        <x:String>Individual Entry</x:String>
+                                                      </scg:List>
+                                                    </ui:SelectItem.Items>
+                                                    <ui:SelectItem.Target>
+                                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="6567755786e4b3cf422b2664681430af" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;&lt;sap id='usr/cmbRK23F-STATUS' /&gt;" WaitForReady="INTERACTIVE" />
+                                                    </ui:SelectItem.Target>
+                                                  </ui:SelectItem>
+                                                </FlowStep>
+                                              </FlowStep.Next>
+                                            </FlowStep>
+                                          </FlowStep.Next>
+                                        </FlowStep>
+                                      </FlowStep.Next>
+                                    </FlowStep>
+                                  </FlowStep.Next>
                                 </FlowStep>
                               </FlowStep.Next>
                             </FlowStep>
@@ -310,5 +382,9 @@
     <x:Reference>__ReferenceID7</x:Reference>
     <x:Reference>__ReferenceID8</x:Reference>
     <x:Reference>__ReferenceID9</x:Reference>
+    <x:Reference>__ReferenceID10</x:Reference>
+    <x:Reference>__ReferenceID11</x:Reference>
+    <x:Reference>__ReferenceID12</x:Reference>
+    <x:Reference>__ReferenceID13</x:Reference>
   </Flowchart>
 </Activity>
