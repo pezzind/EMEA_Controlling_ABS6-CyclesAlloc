@@ -17,6 +17,9 @@
     <x:Property Name="in_QuantitaValue" Type="InArgument(x:String)" />
     <x:Property Name="in_WaitingTime" Type="InArgument(x:String)" />
     <x:Property Name="out_RecordingStatus" Type="OutArgument(x:Boolean)" />
+    <x:Property Name="out_NoItemExists" Type="OutArgument(x:Boolean)" />
+    <x:Property Name="out2_SAPMessage" Type="OutArgument(x:String)" />
+    <x:Property Name="out2_NoItemExists" Type="OutArgument(x:Boolean)" />
   </x:Members>
   <mva:VisualBasic.Settings>
     <x:Null />
@@ -73,6 +76,7 @@
       <AssemblyReference>UiPath.Excel</AssemblyReference>
       <AssemblyReference>UiPath.Mail</AssemblyReference>
       <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.WindowsRuntime</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Flowchart DisplayName="Allocazione Cicli" sap:VirtualizedContainerService.HintSize="1126.4,924.8" sap2010:WorkflowViewState.IdRef="Flowchart_1">
@@ -151,10 +155,12 @@
                     <ui:InvokeWorkflowFile.Arguments>
                       <InArgument x:TypeArguments="x:String" x:Key="in_WaitingTime">[in_WaitingTime]</InArgument>
                       <OutArgument x:TypeArguments="x:Boolean" x:Key="out_RecordingStatus">[RecordingStatus]</OutArgument>
+                      <OutArgument x:TypeArguments="x:String" x:Key="out1_SAPMessage">[out2_SAPMessage]</OutArgument>
+                      <OutArgument x:TypeArguments="x:Boolean" x:Key="out_NoItemExists">[out2_NoItemExists]</OutArgument>
                     </ui:InvokeWorkflowFile.Arguments>
                   </ui:InvokeWorkflowFile>
                   <FlowStep.Next>
-                    <FlowDecision x:Name="__ReferenceID12" Condition="[RecordingStatus = true]" DisplayName="Flow Decision" sap:VirtualizedContainerService.HintSize="79.2,87.2" sap2010:WorkflowViewState.IdRef="FlowDecision_1">
+                    <FlowDecision x:Name="__ReferenceID12" Condition="[RecordingStatus = true or out2_NoItemExists=true]" DisplayName="Flow Decision" sap:VirtualizedContainerService.HintSize="79.2,87.2" sap2010:WorkflowViewState.IdRef="FlowDecision_1">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -178,7 +184,7 @@
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <Assign sap:VirtualizedContainerService.HintSize="243.2,60" sap2010:WorkflowViewState.IdRef="Assign_1">
+                            <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_1">
                               <Assign.To>
                                 <OutArgument x:TypeArguments="x:Boolean">[out_RecordingStatus]</OutArgument>
                               </Assign.To>
@@ -186,6 +192,16 @@
                                 <InArgument x:TypeArguments="x:Boolean">[RecordingStatus]</InArgument>
                               </Assign.Value>
                             </Assign>
+                            <ui:CloseApplication DisplayName="Close Application" sap:VirtualizedContainerService.HintSize="314.4,68.8" sap2010:WorkflowViewState.IdRef="CloseApplication_1">
+                              <ui:CloseApplication.Target>
+                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 760' /&gt;" WaitForReady="INTERACTIVE" />
+                              </ui:CloseApplication.Target>
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </ui:CloseApplication>
                           </Sequence>
                         </FlowStep>
                       </FlowDecision.True>
@@ -335,13 +351,14 @@
                                                               <av:Size x:Key="ShapeSize">200,52.8</av:Size>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke PasteTableOnSap workflow" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_14" UnSafe="False" WorkflowFileName="PasteTableOnSap.xaml">
+                                                          <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" sap2010:Annotation.AnnotationText="B.M.&#xA; Commentare in Test" DisplayName="Invoke PasteTableOnSap workflow" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_14" UnSafe="False" WorkflowFileName="PasteTableOnSap.xaml">
                                                             <ui:InvokeWorkflowFile.Arguments>
                                                               <OutArgument x:TypeArguments="x:String" x:Key="out_DocumentNumber">[out_DocumentNumber]</OutArgument>
                                                             </ui:InvokeWorkflowFile.Arguments>
                                                             <sap:WorkflowViewStateService.ViewState>
                                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                <x:Boolean x:Key="IsAnnotationDocked">False</x:Boolean>
                                                               </scg:Dictionary>
                                                             </sap:WorkflowViewStateService.ViewState>
                                                           </ui:InvokeWorkflowFile>
