@@ -157,14 +157,14 @@
                   <av:PointCollection x:Key="ConnectorLocation">100,367.3 100,417.3</av:PointCollection>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Sequence sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="Sequence_12">
+              <Sequence sap:VirtualizedContainerService.HintSize="2023.2,4674.4" sap2010:WorkflowViewState.IdRef="Sequence_12">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <Assign sap:VirtualizedContainerService.HintSize="1616.8,60" sap2010:WorkflowViewState.IdRef="Assign_18">
+                <Assign sap:VirtualizedContainerService.HintSize="2000.8,60" sap2010:WorkflowViewState.IdRef="Assign_18">
                   <Assign.To>
                     <OutArgument x:TypeArguments="s:DateTime">[datetime1]</OutArgument>
                   </Assign.To>
@@ -172,7 +172,7 @@
                     <InArgument x:TypeArguments="s:DateTime">[Datetime.now]</InArgument>
                   </Assign.Value>
                 </Assign>
-                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="1616.8,52.8" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="2000.8,52.8" sap2010:WorkflowViewState.IdRef="CommentOut_1">
                   <ui:CommentOut.Body>
                     <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="652.8,1221.6" sap2010:WorkflowViewState.IdRef="Sequence_14">
                       <sap:WorkflowViewStateService.ViewState>
@@ -254,11 +254,11 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:CommentOut>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1616.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;firstoverunderabsorptiontextexist value: &quot;+ firstoverunderabsorptiontextexist.ToString]" />
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1616.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;secondoverunderabsorptiontextexist value: &quot;+ secondoverunderabsorptiontextexist.ToString]" />
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1616.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;textisvisible value: &quot;+ textisvisible.ToString]" />
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1616.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;out_RecordingStatus value: &quot;+ out_RecordingStatus.ToString]" />
-                <Assign sap:VirtualizedContainerService.HintSize="1616.8,60" sap2010:WorkflowViewState.IdRef="Assign_15">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="2000.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;firstoverunderabsorptiontextexist value: &quot;+ firstoverunderabsorptiontextexist.ToString]" />
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="2000.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;secondoverunderabsorptiontextexist value: &quot;+ secondoverunderabsorptiontextexist.ToString]" />
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="2000.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;textisvisible value: &quot;+ textisvisible.ToString]" />
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="2000.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;out_RecordingStatus value: &quot;+ out_RecordingStatus.ToString]" />
+                <Assign sap:VirtualizedContainerService.HintSize="2000.8,60" sap2010:WorkflowViewState.IdRef="Assign_15">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:Boolean">[secondoverunderabsorptiontextexist]</OutArgument>
                   </Assign.To>
@@ -266,7 +266,7 @@
                     <InArgument x:TypeArguments="x:Boolean">False</InArgument>
                   </Assign.Value>
                 </Assign>
-                <Assign sap:VirtualizedContainerService.HintSize="1616.8,60" sap2010:WorkflowViewState.IdRef="Assign_25">
+                <Assign sap:VirtualizedContainerService.HintSize="2000.8,60" sap2010:WorkflowViewState.IdRef="Assign_25">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:Boolean">[firstoverunderabsorptiontextexist]</OutArgument>
                   </Assign.To>
@@ -274,7 +274,7 @@
                     <InArgument x:TypeArguments="x:Boolean">False</InArgument>
                   </Assign.Value>
                 </Assign>
-                <Assign sap:VirtualizedContainerService.HintSize="1616.8,60" sap2010:WorkflowViewState.IdRef="Assign_16">
+                <Assign sap:VirtualizedContainerService.HintSize="2000.8,60" sap2010:WorkflowViewState.IdRef="Assign_16">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:Boolean">[textisvisible]</OutArgument>
                   </Assign.To>
@@ -282,7 +282,7 @@
                     <InArgument x:TypeArguments="x:Boolean">False</InArgument>
                   </Assign.Value>
                 </Assign>
-                <Assign sap:VirtualizedContainerService.HintSize="1616.8,60" sap2010:WorkflowViewState.IdRef="Assign_20">
+                <Assign sap:VirtualizedContainerService.HintSize="2000.8,60" sap2010:WorkflowViewState.IdRef="Assign_20">
                   <Assign.To>
                     <OutArgument x:TypeArguments="s:DateTime">[datetime1]</OutArgument>
                   </Assign.To>
@@ -290,7 +290,7 @@
                     <InArgument x:TypeArguments="s:DateTime">[Datetime.now]</InArgument>
                   </Assign.Value>
                 </Assign>
-                <Assign sap:VirtualizedContainerService.HintSize="1616.8,60" sap2010:WorkflowViewState.IdRef="Assign_22">
+                <Assign sap:VirtualizedContainerService.HintSize="2000.8,60" sap2010:WorkflowViewState.IdRef="Assign_22">
                   <Assign.To>
                     <OutArgument x:TypeArguments="x:Boolean">[out_RecordingStatus]</OutArgument>
                   </Assign.To>
@@ -298,7 +298,7 @@
                     <InArgument x:TypeArguments="x:Boolean">False</InArgument>
                   </Assign.Value>
                 </Assign>
-                <ui:SendHotkey DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Send Hotkey" EmptyField="False" sap:VirtualizedContainerService.HintSize="1616.8,117.6" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="end" KeyModifiers="Ctrl" SendWindowMessages="False" SpecialKey="True">
+                <ui:SendHotkey DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Send Hotkey" EmptyField="False" sap:VirtualizedContainerService.HintSize="2000.8,117.6" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="end" KeyModifiers="Ctrl" SendWindowMessages="False" SpecialKey="True">
                   <ui:SendHotkey.Target>
                     <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&#xA;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE" />
                   </ui:SendHotkey.Target>
@@ -309,7 +309,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:SendHotkey>
-                <DoWhile DisplayName="Do While" sap:VirtualizedContainerService.HintSize="1616.8,2644" sap2010:WorkflowViewState.IdRef="DoWhile_5">
+                <DoWhile DisplayName="Do While" sap:VirtualizedContainerService.HintSize="2000.8,3035.2" sap2010:WorkflowViewState.IdRef="DoWhile_5">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -317,7 +317,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                   <DoWhile.Condition>[textisvisible=false and out_RecordingStatus = false]</DoWhile.Condition>
-                  <Sequence sap:VirtualizedContainerService.HintSize="1591.2,2481.6" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                  <Sequence sap:VirtualizedContainerService.HintSize="1975.2,2872.8" sap2010:WorkflowViewState.IdRef="Sequence_11">
                     <Sequence.Variables>
                       <Variable x:TypeArguments="scg:IEnumerable(str:Match)" Name="overunderabsorptionmatchresult" />
                       <Variable x:TypeArguments="x:Boolean" Name="costelementstextexist" />
@@ -328,7 +328,7 @@
                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="1568.8,60" sap2010:WorkflowViewState.IdRef="Assign_21">
+                    <Assign sap:VirtualizedContainerService.HintSize="1952.8,60" sap2010:WorkflowViewState.IdRef="Assign_21">
                       <Assign.To>
                         <OutArgument x:TypeArguments="s:DateTime">[datetime2]</OutArgument>
                       </Assign.To>
@@ -336,7 +336,8 @@
                         <InArgument x:TypeArguments="s:DateTime">[Datetime.now]</InArgument>
                       </Assign.Value>
                     </Assign>
-                    <ui:TextExists DisplayName="Text Exists 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1568.8,135.2" sap2010:WorkflowViewState.IdRef="TextExists_4" Occurrence="1" Result="[secondoverunderabsorptiontextexist]" Text="* Over/Underabsorption">
+                    <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="1952.8,22.4" sap2010:WorkflowViewState.IdRef="Delay_3" />
+                    <ui:TextExists DisplayName="Text Exists 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1952.8,135.2" sap2010:WorkflowViewState.IdRef="TextExists_4" Occurrence="1" Result="[secondoverunderabsorptiontextexist]" Text="* Over/Underabsorption">
                       <ui:TextExists.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="4e721480abbd1471024eb9ec693f0ddb" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
                       </ui:TextExists.Target>
@@ -347,7 +348,7 @@
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                     </ui:TextExists>
-                    <ui:GetVisibleText WordsInfo="{x:Null}" DisplayName="Get Visible Text 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1568.8,107.2" sap2010:WorkflowViewState.IdRef="GetVisibleText_1">
+                    <ui:GetVisibleText WordsInfo="{x:Null}" DisplayName="Get Visible Text 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1952.8,107.2" sap2010:WorkflowViewState.IdRef="GetVisibleText_1">
                       <ui:GetVisibleText.Target>
                         <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="c3b995e71d6d5826fdf50e5386b0fa6f" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE" />
                       </ui:GetVisibleText.Target>
@@ -355,9 +356,9 @@
                         <OutArgument x:TypeArguments="ui:GenericValue">[ScreenScrepingResult]</OutArgument>
                       </ui:GetVisibleText.Text>
                     </ui:GetVisibleText>
-                    <ui:Matches BuilderPattern="(* Over/Underabsorption)" sap:VirtualizedContainerService.HintSize="1568.8,60" sap2010:WorkflowViewState.IdRef="Matches_1" Input="[ScreenScrepingResult]" IsBuilderTabModified="True" Model="[{&quot;Index&quot;:0,&quot;OperationID&quot;:&quot;LIT&quot;,&quot;OperationName&quot;:&quot;Literal&quot;,&quot;OperationValue&quot;:&quot;(* Over\/Underabsorption)&quot;,&quot;QuantifierFirstValue&quot;:&quot;1&quot;,&quot;QuantifierID&quot;:&quot;EXT&quot;,&quot;QuantifierName&quot;:&quot;Exactly&quot;,&quot;QuantifierSecondValue&quot;:null}]" Pattern="(Over/Underabsorption)" RegexOption="IgnoreCase" Result="[overunderabsorptionmatchresult]" />
-                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1568.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;overunderabsorptionmatchresult count: &quot;+ cstr(overunderabsorptionmatchresult.count())]" />
-                    <If Condition="[overunderabsorptionmatchresult.count() = 2]" sap:VirtualizedContainerService.HintSize="1568.8,1608.8" sap2010:WorkflowViewState.IdRef="If_14">
+                    <ui:Matches BuilderPattern="(* Over/Underabsorption)" sap:VirtualizedContainerService.HintSize="1952.8,60" sap2010:WorkflowViewState.IdRef="Matches_1" Input="[ScreenScrepingResult]" IsBuilderTabModified="True" Model="[{&quot;Index&quot;:0,&quot;OperationID&quot;:&quot;LIT&quot;,&quot;OperationName&quot;:&quot;Literal&quot;,&quot;OperationValue&quot;:&quot;(* Over\/Underabsorption)&quot;,&quot;QuantifierFirstValue&quot;:&quot;1&quot;,&quot;QuantifierID&quot;:&quot;EXT&quot;,&quot;QuantifierName&quot;:&quot;Exactly&quot;,&quot;QuantifierSecondValue&quot;:null}]" Pattern="(Over/Underabsorption)" RegexOption="IgnoreCase" Result="[overunderabsorptionmatchresult]" />
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1952.8,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;overunderabsorptionmatchresult count: &quot;+ cstr(overunderabsorptionmatchresult.count())]" />
+                    <If Condition="[overunderabsorptionmatchresult.count() = 2]" sap:VirtualizedContainerService.HintSize="1952.8,1937.6" sap2010:WorkflowViewState.IdRef="If_14">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -405,7 +406,7 @@
                         </Sequence>
                       </If.Then>
                       <If.Else>
-                        <If Condition="[overunderabsorptionmatchresult.count() = 1]" sap:VirtualizedContainerService.HintSize="1207.2,1459.2" sap2010:WorkflowViewState.IdRef="If_5">
+                        <If Condition="[overunderabsorptionmatchresult.count() = 1]" sap:VirtualizedContainerService.HintSize="1591.2,1788" sap2010:WorkflowViewState.IdRef="If_5">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -413,7 +414,7 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                           <If.Then>
-                            <Sequence sap:VirtualizedContainerService.HintSize="1082.4,1309.6" sap2010:WorkflowViewState.IdRef="Sequence_22">
+                            <Sequence sap:VirtualizedContainerService.HintSize="1466.4,1638.4" sap2010:WorkflowViewState.IdRef="Sequence_22">
                               <Sequence.Variables>
                                 <Variable x:TypeArguments="x:Boolean" Name="statisticalpostingstextexist" />
                               </Sequence.Variables>
@@ -423,7 +424,7 @@
                                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <ui:TextExists DisplayName="Text Exists 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1060,135.2" sap2010:WorkflowViewState.IdRef="TextExists_6" Occurrence="1" Result="[costelementstextexist]" Text="Cost Elements">
+                              <ui:TextExists DisplayName="Text Exists 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1444,135.2" sap2010:WorkflowViewState.IdRef="TextExists_6" Occurrence="1" Result="[costelementstextexist]" Text="Cost Elements">
                                 <ui:TextExists.Target>
                                   <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="4e721480abbd1471024eb9ec693f0ddb" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
                                 </ui:TextExists.Target>
@@ -434,29 +435,51 @@
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                               </ui:TextExists>
-                              <If Condition="[costelementstextexist]" sap:VirtualizedContainerService.HintSize="1060,1009.6" sap2010:WorkflowViewState.IdRef="If_13">
+                              <ui:TextExists DisplayName="Text Exists 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="1444,135.2" sap2010:WorkflowViewState.IdRef="TextExists_7" Occurrence="1" Result="[statisticalpostingstextexist]" Text="Statistical Postings">
+                                <ui:TextExists.Target>
+                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="4e721480abbd1471024eb9ec693f0ddb" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                                </ui:TextExists.Target>
+                                <sap:WorkflowViewStateService.ViewState>
+                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                  </scg:Dictionary>
+                                </sap:WorkflowViewStateService.ViewState>
+                              </ui:TextExists>
+                              <If Condition="[statisticalpostingstextexist and costelementstextexist]" sap:VirtualizedContainerService.HintSize="1444,1163.2" sap2010:WorkflowViewState.IdRef="If_13">
                                 <If.Then>
-                                  <Sequence sap:VirtualizedContainerService.HintSize="336.8,464.8" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                  <Sequence sap:VirtualizedContainerService.HintSize="336.8,492.8" sap2010:WorkflowViewState.IdRef="Sequence_15">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;i'm changing out_RecordingStatus value: from False to True&quot;]" />
-                                    <ui:CloseApplication DisplayName="Close Application 'saplogon.exe SAP'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_1">
-                                      <ui:CloseApplication.Target>
-                                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="9101bd97edc00df8520a2d005148ba14" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;" WaitForReady="INTERACTIVE" />
-                                      </ui:CloseApplication.Target>
+                                    <ui:ClickText ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_DOUBLE" DisplayName="Double Click Text" FormattedText="False" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="ClickText_6" KeyModifiers="None" MouseButton="BTN_LEFT" Occurrence="1" SendWindowMessages="False" Text="* Over/Underabsorption">
+                                      <ui:ClickText.CursorPosition>
+                                        <ui:CursorPosition Position="Center">
+                                          <ui:CursorPosition.OffsetX>
+                                            <InArgument x:TypeArguments="x:Int32" />
+                                          </ui:CursorPosition.OffsetX>
+                                          <ui:CursorPosition.OffsetY>
+                                            <InArgument x:TypeArguments="x:Int32" />
+                                          </ui:CursorPosition.OffsetY>
+                                        </ui:CursorPosition>
+                                      </ui:ClickText.CursorPosition>
+                                      <ui:ClickText.Target>
+                                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="f1cb481f8c3947543a4fbdb9edd4d233" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE" />
+                                      </ui:ClickText.Target>
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
-                                    </ui:CloseApplication>
-                                    <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_23">
+                                    </ui:ClickText>
+                                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;I click Statistical Posting's over/underabsorbtion&quot;]" />
+                                    <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_34">
                                       <Assign.To>
-                                        <OutArgument x:TypeArguments="x:Boolean">[out_RecordingStatus]</OutArgument>
+                                        <OutArgument x:TypeArguments="x:Boolean">[textisvisible]</OutArgument>
                                       </Assign.To>
                                       <Assign.Value>
                                         <InArgument x:TypeArguments="x:Boolean">True</InArgument>
@@ -465,25 +488,14 @@
                                   </Sequence>
                                 </If.Then>
                                 <If.Else>
-                                  <Sequence sap:VirtualizedContainerService.HintSize="698.4,860" sap2010:WorkflowViewState.IdRef="Sequence_21">
+                                  <Sequence sap:VirtualizedContainerService.HintSize="1082.4,1013.6" sap2010:WorkflowViewState.IdRef="Sequence_21">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <ui:TextExists DisplayName="Text Exists 'GuiUserArea  usr'" FormattedText="False" sap:VirtualizedContainerService.HintSize="676,135.2" sap2010:WorkflowViewState.IdRef="TextExists_7" Occurrence="1" Result="[statisticalpostingstextexist]" Text="Statistical Postings">
-                                      <ui:TextExists.Target>
-                                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="4e721480abbd1471024eb9ec693f0ddb" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
-                                      </ui:TextExists.Target>
-                                      <sap:WorkflowViewStateService.ViewState>
-                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                                        </scg:Dictionary>
-                                      </sap:WorkflowViewStateService.ViewState>
-                                    </ui:TextExists>
-                                    <If Condition="[statisticalpostingstextexist]" sap:VirtualizedContainerService.HintSize="676,560" sap2010:WorkflowViewState.IdRef="If_12">
+                                    <If Condition="[statisticalpostingstextexist]" sap:VirtualizedContainerService.HintSize="1060,888.8" sap2010:WorkflowViewState.IdRef="If_12">
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -491,14 +503,14 @@
                                         </scg:Dictionary>
                                       </sap:WorkflowViewStateService.ViewState>
                                       <If.Then>
-                                        <Sequence sap:VirtualizedContainerService.HintSize="336.8,410.4" sap2010:WorkflowViewState.IdRef="Sequence_20">
+                                        <Sequence sap:VirtualizedContainerService.HintSize="336.8,492.8" sap2010:WorkflowViewState.IdRef="Sequence_20">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                               <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
-                                          <ui:ClickText ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_DOUBLE" DisplayName="Double Click Text" FormattedText="False" sap:VirtualizedContainerService.HintSize="314.4,52.8" sap2010:WorkflowViewState.IdRef="ClickText_5" KeyModifiers="None" MouseButton="BTN_LEFT" Occurrence="1" SendWindowMessages="False" Text="* Over/Underabsorption">
+                                          <ui:ClickText ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_DOUBLE" DisplayName="Double Click Text" FormattedText="False" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="ClickText_5" KeyModifiers="None" MouseButton="BTN_LEFT" Occurrence="1" SendWindowMessages="False" Text="* Over/Underabsorption">
                                             <ui:ClickText.CursorPosition>
                                               <ui:CursorPosition Position="Center">
                                                 <ui:CursorPosition.OffsetX>
@@ -514,12 +526,12 @@
                                             </ui:ClickText.Target>
                                             <sap:WorkflowViewStateService.ViewState>
                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
                                           </ui:ClickText>
-                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;i'm changing textvisible value: from False to True&quot;]" />
+                                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_9" Level="Info" Message="[&quot;I find only Statistical Posting Table&quot;]" />
                                           <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_24">
                                             <Assign.To>
                                               <OutArgument x:TypeArguments="x:Boolean">[textisvisible]</OutArgument>
@@ -531,17 +543,56 @@
                                         </Sequence>
                                       </If.Then>
                                       <If.Else>
-                                        <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Type Into 'GuiUserArea  usr'" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_21" SendWindowMessages="False" SimulateType="False" Text="%[k(pgup)]">
-                                          <ui:TypeInto.Target>
-                                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="4e721480abbd1471024eb9ec693f0ddb" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE" />
-                                          </ui:TypeInto.Target>
+                                        <Sequence sap:VirtualizedContainerService.HintSize="698.4,739.2" sap2010:WorkflowViewState.IdRef="Sequence_27">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
-                                        </ui:TypeInto>
+                                          <If Condition="[costelementstextexist]" sap:VirtualizedContainerService.HintSize="676,614.4" sap2010:WorkflowViewState.IdRef="If_18">
+                                            <If.Then>
+                                              <Sequence sap:VirtualizedContainerService.HintSize="336.8,464.8" sap2010:WorkflowViewState.IdRef="Sequence_28">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_10" Level="Info" Message="[&quot;I find only Cost Element Table&quot;]" />
+                                                <ui:CloseApplication DisplayName="Close Application 'saplogon.exe SAP'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_2">
+                                                  <ui:CloseApplication.Target>
+                                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="9101bd97edc00df8520a2d005148ba14" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;" WaitForReady="INTERACTIVE" />
+                                                  </ui:CloseApplication.Target>
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </ui:CloseApplication>
+                                                <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_33">
+                                                  <Assign.To>
+                                                    <OutArgument x:TypeArguments="x:Boolean">[out_RecordingStatus]</OutArgument>
+                                                  </Assign.To>
+                                                  <Assign.Value>
+                                                    <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                                                  </Assign.Value>
+                                                </Assign>
+                                              </Sequence>
+                                            </If.Then>
+                                            <If.Else>
+                                              <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Type Into 'GuiUserArea  usr'" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_21" SendWindowMessages="False" SimulateType="False" Text="%[k(pgup)]">
+                                                <ui:TypeInto.Target>
+                                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="4e721480abbd1471024eb9ec693f0ddb" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE" />
+                                                </ui:TypeInto.Target>
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                              </ui:TypeInto>
+                                            </If.Else>
+                                          </If>
+                                        </Sequence>
                                       </If.Else>
                                     </If>
                                   </Sequence>
@@ -575,7 +626,7 @@
                       <av:Size x:Key="ShapeSize">200,52.8</av:Size>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <If Condition="[out_RecordingStatus = true]" sap:VirtualizedContainerService.HintSize="680.8,1065.6" sap2010:WorkflowViewState.IdRef="If_9">
+                  <If Condition="[out_RecordingStatus = true]" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="If_9">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>

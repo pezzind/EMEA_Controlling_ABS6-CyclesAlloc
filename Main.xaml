@@ -223,7 +223,7 @@
               <av:PointCollection x:Key="ConnectorLocation">290,346.4 290,393.6</av:PointCollection>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <TryCatch DisplayName="Try process" sap:VirtualizedContainerService.HintSize="1323.2,3329.6" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+          <TryCatch DisplayName="Try process" sap:VirtualizedContainerService.HintSize="1537.6,3329.6" sap2010:WorkflowViewState.IdRef="TryCatch_2">
             <TryCatch.Variables>
               <Variable x:TypeArguments="x:Boolean" Name="NoItemExists" />
             </TryCatch.Variables>
@@ -233,7 +233,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
             <TryCatch.Try>
-              <Sequence sap:VirtualizedContainerService.HintSize="1305.6,3098.4" sap2010:WorkflowViewState.IdRef="Sequence_186">
+              <Sequence sap:VirtualizedContainerService.HintSize="1520,3098.4" sap2010:WorkflowViewState.IdRef="Sequence_186">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:Boolean" Name="excelfileexist" />
                 </Sequence.Variables>
@@ -243,7 +243,7 @@
                     <x:Boolean x:Key="IsPinned">True</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
-                <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke CloseStartMenu workflow" sap:VirtualizedContainerService.HintSize="1283.2,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_25" UnSafe="False" WorkflowFileName="CloseStartMenu.xaml">
+                <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke CloseStartMenu workflow" sap:VirtualizedContainerService.HintSize="1497.6,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_25" UnSafe="False" WorkflowFileName="CloseStartMenu.xaml">
                   <ui:InvokeWorkflowFile.Arguments>
                     <scg:Dictionary x:TypeArguments="x:String, Argument" />
                   </ui:InvokeWorkflowFile.Arguments>
@@ -254,7 +254,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:InvokeWorkflowFile>
-                <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke RetrieveXLSTableConfig workflow" sap:VirtualizedContainerService.HintSize="1283.2,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_26" UnSafe="False" WorkflowFileName="RetrieveXLSTableConfig.xaml">
+                <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke RetrieveXLSTableConfig workflow" sap:VirtualizedContainerService.HintSize="1497.6,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_26" UnSafe="False" WorkflowFileName="RetrieveXLSTableConfig.xaml">
                   <ui:InvokeWorkflowFile.Arguments>
                     <OutArgument x:TypeArguments="scg:Dictionary(x:String, sd:DataTable)" x:Key="out_configDict">[configDict]</OutArgument>
                     <InArgument x:TypeArguments="x:String" x:Key="in_xlsName">[configMap("abs6.cyal.variant.xls.path").ToString]</InArgument>
@@ -266,14 +266,14 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:InvokeWorkflowFile>
-                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1283.2,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_17" Level="Info" Message="[string.IsNullOrEmpty(configDict.Keys.ToString).ToString]">
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="1497.6,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_17" Level="Info" Message="[string.IsNullOrEmpty(configDict.Keys.ToString).ToString]">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsPinned">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:LogMessage>
-                <Sequence DisplayName="Get credentials" sap:VirtualizedContainerService.HintSize="1283.2,52.8" sap2010:WorkflowViewState.IdRef="Sequence_152">
+                <Sequence DisplayName="Get credentials" sap:VirtualizedContainerService.HintSize="1497.6,52.8" sap2010:WorkflowViewState.IdRef="Sequence_152">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -294,7 +294,7 @@
                   <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="abs6.cyal.sap.credentials" DisplayName="Get SAP credentials" sap:VirtualizedContainerService.HintSize="200,22.4" sap2010:WorkflowViewState.IdRef="GetRobotCredential_8" Password="[SAPPassword]" Username="[SAPUserName]" />
                   <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="abs6.emea.mail.server.credentials" DisplayName="Get Outlook credentials" sap:VirtualizedContainerService.HintSize="200,22.4" sap2010:WorkflowViewState.IdRef="GetRobotCredential_9" Password="[OutlookPassword]" Username="[OutlookUsername]" />
                 </Sequence>
-                <ui:PathExists DisplayName="Path Exists" Exists="[excelfileexist]" sap:VirtualizedContainerService.HintSize="1283.2,90.4" sap2010:WorkflowViewState.IdRef="PathExists_1" Path="[configMap(&quot;abs6.cyal.folder.path&quot;)+configMap(&quot;abs6.cyal.file.name&quot;)+&quot;_&quot;+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;]" PathType="File">
+                <ui:PathExists DisplayName="Path Exists" Exists="[excelfileexist]" sap:VirtualizedContainerService.HintSize="1497.6,90.4" sap2010:WorkflowViewState.IdRef="PathExists_1" Path="[configMap(&quot;abs6.cyal.folder.path&quot;)+configMap(&quot;abs6.cyal.file.name&quot;)+&quot;_&quot;+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;]" PathType="File">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -302,7 +302,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:PathExists>
-                <If Condition="[excelfileexist = true]" sap:VirtualizedContainerService.HintSize="1283.2,209.6" sap2010:WorkflowViewState.IdRef="If_4">
+                <If Condition="[excelfileexist = true]" sap:VirtualizedContainerService.HintSize="1497.6,209.6" sap2010:WorkflowViewState.IdRef="If_4">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -313,7 +313,7 @@
                     <ui:Delete ContinueOnError="{x:Null}" sap:VirtualizedContainerService.HintSize="200,22.4" sap2010:WorkflowViewState.IdRef="Delete_1" Path="[configMap(&quot;abs6.cyal.folder.path&quot;)+configMap(&quot;abs6.cyal.file.name&quot;)+&quot;_&quot;+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;]" />
                   </If.Then>
                 </If>
-                <ui:ForEach x:TypeArguments="x:Object" CurrentIndex="{x:Null}" DisplayName="For Each" sap:VirtualizedContainerService.HintSize="1283.2,52.8" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[configDict.Keys]">
+                <ui:ForEach x:TypeArguments="x:Object" CurrentIndex="{x:Null}" DisplayName="For Each" sap:VirtualizedContainerService.HintSize="1497.6,52.8" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[configDict.Keys]">
                   <ui:ForEach.Body>
                     <ActivityAction x:TypeArguments="x:Object">
                       <ActivityAction.Argument>
@@ -344,20 +344,20 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:ForEach>
-                <ui:ForEachRow CurrentIndex="{x:Null}" DataTable="[excelDataTable]" DisplayName="For Each Row" sap:VirtualizedContainerService.HintSize="1283.2,1740" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                <ui:ForEachRow CurrentIndex="{x:Null}" DataTable="[excelDataTable]" DisplayName="For Each Row" sap:VirtualizedContainerService.HintSize="1497.6,1740" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
                   <ui:ForEachRow.Body>
                     <ActivityAction x:TypeArguments="sd:DataRow">
                       <ActivityAction.Argument>
                         <DelegateInArgument x:TypeArguments="sd:DataRow" Name="row" />
                       </ActivityAction.Argument>
-                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="1252.8,1591.2" sap2010:WorkflowViewState.IdRef="Sequence_188">
+                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="1467.2,1591.2" sap2010:WorkflowViewState.IdRef="Sequence_188">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             <x:Boolean x:Key="IsPinned">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <If Condition="[row(&quot;Status&quot;).ToString = &quot;Completo&quot;]" sap:VirtualizedContainerService.HintSize="1230.4,1466.4" sap2010:WorkflowViewState.IdRef="If_5">
+                        <If Condition="[row(&quot;Status&quot;).ToString = &quot;Completo&quot;]" sap:VirtualizedContainerService.HintSize="1444.8,1466.4" sap2010:WorkflowViewState.IdRef="If_5">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -365,7 +365,7 @@
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
                           <If.Else>
-                            <If Condition="[string.IsNullOrEmpty(row(&quot;Variante&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Sheet Name&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Cost. Elem.&quot;).ToString) or string.IsNullOrEmpty(row(&quot;C. Cost&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Valuta&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Quantità&quot;).ToString)]" sap:VirtualizedContainerService.HintSize="1105.6,1316.8" sap2010:WorkflowViewState.IdRef="If_1">
+                            <If Condition="[string.IsNullOrEmpty(row(&quot;Variante&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Sheet Name&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Cost. Elem.&quot;).ToString) or string.IsNullOrEmpty(row(&quot;C. Cost&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Valuta&quot;).ToString) or string.IsNullOrEmpty(row(&quot;Quantità&quot;).ToString)]" sap:VirtualizedContainerService.HintSize="1320,1316.8" sap2010:WorkflowViewState.IdRef="If_1">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsPinned">True</x:Boolean>
@@ -376,7 +376,7 @@
                                 <Throw Exception="[new Exception(&quot;Excel Table's value cannot be null&quot;)]" sap:VirtualizedContainerService.HintSize="200,22.4" sap2010:WorkflowViewState.IdRef="Throw_1" />
                               </If.Then>
                               <If.Else>
-                                <Sequence sap:VirtualizedContainerService.HintSize="880.8,1167.2" sap2010:WorkflowViewState.IdRef="Sequence_189">
+                                <Sequence sap:VirtualizedContainerService.HintSize="1095.2,1167.2" sap2010:WorkflowViewState.IdRef="Sequence_189">
                                   <Sequence.Variables>
                                     <Variable x:TypeArguments="x:Boolean" Name="RecordingStatus" />
                                   </Sequence.Variables>
@@ -386,20 +386,29 @@
                                       <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
-                                  <ui:WriteCell Cell="[&quot;G&quot;+ cstr(cint(excelDataTable.Rows.IndexOf(row)) + 2)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="858.4,116" sap2010:WorkflowViewState.IdRef="WriteCell_1" SheetName="Sheet1" Text="Incompleto" WorkbookPath="[configMap(&quot;abs6.cyal.variant.xls.path&quot;).ToString]">
+                                  <ui:WriteCell Cell="[&quot;G&quot;+ cstr(cint(excelDataTable.Rows.IndexOf(row)) + 2)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="1072.8,116" sap2010:WorkflowViewState.IdRef="WriteCell_1" SheetName="Sheet1" Text="Incompleto" WorkbookPath="[configMap(&quot;abs6.cyal.variant.xls.path&quot;).ToString]">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
                                   </ui:WriteCell>
-                                  <If Condition="[row(&quot;Status&quot;).ToString= &quot;Completo&quot;]" sap:VirtualizedContainerService.HintSize="858.4,886.4" sap2010:WorkflowViewState.IdRef="If_7">
+                                  <If Condition="[row(&quot;Status&quot;).ToString= &quot;Completo&quot;]" sap:VirtualizedContainerService.HintSize="1072.8,886.4" sap2010:WorkflowViewState.IdRef="If_7">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                         <x:Boolean x:Key="IsPinned">True</x:Boolean>
                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
+                                    <If.Then>
+                                      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_21" Level="Info" Message="[&quot;The STATUS of The Variant n°&quot;+row(&quot;Variante&quot;).ToString+&quot; is: &quot;+row(&quot;Status&quot;).ToString]">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsPinned">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </ui:LogMessage>
+                                    </If.Then>
                                     <If.Else>
                                       <Sequence sap:VirtualizedContainerService.HintSize="733.6,736.8" sap2010:WorkflowViewState.IdRef="Sequence_192">
                                         <sap:WorkflowViewStateService.ViewState>
@@ -566,7 +575,7 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:ForEachRow>
-                <ui:SendMail Bcc="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" TimeoutMS="{x:Null}" sap2010:Annotation.AnnotationText="B.M.&#xA; Commentare in Test" Body="[configMap(&quot;abs6.cyal.mail.summary.body&quot;)+&quot;File excel Path: &quot;+&quot;&lt;html&gt;&lt;a href=&quot;&quot;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&quot;&quot;&gt;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&lt;/a&gt;&lt;/html&gt;&quot;+vbnewline+&quot;&lt;html&gt;&lt;table border=&quot;+&quot;1&quot;+&quot;&gt;&quot;+ &quot;&lt;tr&gt; &lt;td&gt;Variante&lt;/td&gt;&lt;td&gt;N° Documento&lt;/td&gt;&lt;/tr&gt;&quot;+HTMLTable +&quot;&lt;/table&gt;&lt;/html&gt;&quot;]" Cc="[configMap(&quot;abs6.cyal.mail.summary.recipientsCC&quot;)]" DisplayName="Send SMTP Mail Message" Email="[SMTPAccountUserName]" EnableSSL="True" sap:VirtualizedContainerService.HintSize="1283.2,146.4" sap2010:WorkflowViewState.IdRef="SendMail_2" IsBodyHtml="True" Password="[new System.Net.NetworkCredential(string.Empty, SMTPACCOUNTPassword).Password]" Port="[SMTPPort]" SecureConnection="Auto" Server="[SMTPServer]" Subject="[&quot;Allocazione Cicli &quot;+ date.Now.AddMonths(-1).ToString(&quot;MM_yyyy&quot;)]" To="[configMap(&quot;abs6.cyal.mail.summary.recipientsTo&quot;).ToString]">
+                <ui:SendMail Bcc="{x:Null}" From="{x:Null}" MailMessage="{x:Null}" Name="{x:Null}" TimeoutMS="{x:Null}" sap2010:Annotation.AnnotationText="B.M.&#xA; Commentare in Test" Body="[configMap(&quot;abs6.cyal.mail.summary.body&quot;)+&quot;File excel Path: &quot;+&quot;&lt;html&gt;&lt;a href=&quot;&quot;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&quot;&quot;&gt;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&lt;/a&gt;&lt;/html&gt;&quot;+vbnewline+&quot;&lt;html&gt;&lt;table border=&quot;+&quot;1&quot;+&quot;&gt;&quot;+ &quot;&lt;tr&gt; &lt;td&gt;Variante&lt;/td&gt;&lt;td&gt;N° Documento&lt;/td&gt;&lt;/tr&gt;&quot;+HTMLTable +&quot;&lt;/table&gt;&lt;/html&gt;&quot;]" Cc="[configMap(&quot;abs6.cyal.mail.summary.recipientsCC&quot;)]" DisplayName="Send SMTP Mail Message" Email="[SMTPAccountUserName]" EnableSSL="True" sap:VirtualizedContainerService.HintSize="1497.6,146.4" sap2010:WorkflowViewState.IdRef="SendMail_2" IsBodyHtml="True" Password="[new System.Net.NetworkCredential(string.Empty, SMTPACCOUNTPassword).Password]" Port="[SMTPPort]" SecureConnection="Auto" Server="[SMTPServer]" Subject="[&quot;Allocazione Cicli &quot;+ date.Now.AddMonths(-1).ToString(&quot;MM_yyyy&quot;)]" To="[configMap(&quot;abs6.cyal.mail.summary.recipientsTo&quot;).ToString]">
                   <ui:SendMail.Files>
                     <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
                   </ui:SendMail.Files>
