@@ -59,7 +59,6 @@
       <AssemblyReference>UiPath.Mail</AssemblyReference>
       <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
       <AssemblyReference>System.ValueTuple</AssemblyReference>
-      <AssemblyReference>System.Runtime.WindowsRuntime</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence DisplayName="Convert Excel Col name to Col Number" sap:VirtualizedContainerService.HintSize="551.2,4681.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
@@ -78,19 +77,19 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="528.8,22.4" sap2010:WorkflowViewState.IdRef="Delay_1" />
-    <ui:ExcelApplicationScope Password="{x:Null}" AutoSave="False" CreateNewFile="False" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="528.8,4494.4" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_2" WorkbookPath="[in_FolderPath+in_FileName+&quot;_&quot;+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;]">
+    <ui:ExcelApplicationScope Password="{x:Null}" AutoSave="False" CreateNewFile="False" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="820,5612" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_2" WorkbookPath="[in_FolderPath+in_FileName+&quot;_&quot;+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;]">
       <ui:ExcelApplicationScope.Body>
         <ActivityAction x:TypeArguments="ui:WorkbookApplication">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="ui:WorkbookApplication" Name="ExcelWorkbookScope" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="459.2,4384.8" sap2010:WorkflowViewState.IdRef="Sequence_5">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="805.6,5502.4" sap2010:WorkflowViewState.IdRef="Sequence_5">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach Window 'EXCEL.EXE test_202001'" sap:VirtualizedContainerService.HintSize="436.8,294.4" sap2010:WorkflowViewState.IdRef="WindowScope_10" InformativeScreenshot="4dafa7dee1f03590bbf6605a3c3943b8" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='*- Excel' /&gt;">
+            <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach Window 'EXCEL.EXE test_202001'" sap:VirtualizedContainerService.HintSize="783.2,294.4" sap2010:WorkflowViewState.IdRef="WindowScope_10" InformativeScreenshot="4dafa7dee1f03590bbf6605a3c3943b8" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='*- Excel' /&gt;">
               <ui:WindowScope.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
@@ -113,7 +112,7 @@
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
             </ui:WindowScope>
-            <Sequence DisplayName="Create Pivot" sap:VirtualizedContainerService.HintSize="436.8,3120.8" sap2010:WorkflowViewState.IdRef="Sequence_16">
+            <Sequence DisplayName="Create Pivot" sap:VirtualizedContainerService.HintSize="783.2,3120.8" sap2010:WorkflowViewState.IdRef="Sequence_16">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -237,13 +236,13 @@
                       </Sequence>
                       <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="336.8,52.8" sap2010:WorkflowViewState.IdRef="CommentOut_2">
                         <ui:CommentOut.Body>
-                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="508.8,270.4" sap2010:WorkflowViewState.IdRef="Sequence_45">
+                          <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="222.4,270.4" sap2010:WorkflowViewState.IdRef="Sequence_45">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
-                            <Sequence DisplayName="First Pivot Tables  column" sap:VirtualizedContainerService.HintSize="486.4,52.8" sap2010:WorkflowViewState.IdRef="Sequence_42">
+                            <Sequence DisplayName="First Pivot Tables  column" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="Sequence_42">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -308,7 +307,7 @@
                                 </Sequence>
                               </While>
                             </Sequence>
-                            <Sequence DisplayName="Second Pivot Tables column" sap:VirtualizedContainerService.HintSize="486.4,52.8" sap2010:WorkflowViewState.IdRef="Sequence_43">
+                            <Sequence DisplayName="Second Pivot Tables column" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="Sequence_43">
                               <sap:WorkflowViewStateService.ViewState>
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -392,7 +391,7 @@
                           </ui:Target>
                         </ui:TypeInto.Target>
                       </ui:TypeInto>
-                      <ui:Click DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DelayBefore="60000" DisplayName="Click 'push button  OK'" sap:VirtualizedContainerService.HintSize="336.8,107.2" sap2010:WorkflowViewState.IdRef="Click_15" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                      <ui:Click ClickType="CLICK_SINGLE" DelayBefore="60000" DelayMS="5000" DisplayName="Click 'push button  OK'" sap:VirtualizedContainerService.HintSize="336.8,107.2" sap2010:WorkflowViewState.IdRef="Click_15" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                         <ui:Click.CursorPosition>
                           <ui:CursorPosition Position="Center">
                             <ui:CursorPosition.OffsetX>
@@ -422,20 +421,20 @@
                 </sap:WorkflowViewStateService.ViewState>
               </ui:WindowScope>
             </Sequence>
-            <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach Window 'EXCEL.EXE test_202001'" sap:VirtualizedContainerService.HintSize="436.8,764.8" sap2010:WorkflowViewState.IdRef="WindowScope_14" InformativeScreenshot="4dafa7dee1f03590bbf6605a3c3943b8" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='*- Excel' /&gt;">
+            <ui:WindowScope ApplicationWindow="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" Window="{x:Null}" DisplayName="Attach Window 'EXCEL.EXE test_202001'" sap:VirtualizedContainerService.HintSize="783.2,1882.4" sap2010:WorkflowViewState.IdRef="WindowScope_14" InformativeScreenshot="4dafa7dee1f03590bbf6605a3c3943b8" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='*- Excel' /&gt;">
               <ui:WindowScope.Body>
                 <ActivityAction x:TypeArguments="x:Object">
                   <ActivityAction.Argument>
                     <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
                   </ActivityAction.Argument>
-                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="336.8,617.6" sap2010:WorkflowViewState.IdRef="Sequence_35">
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="768.8,1735.2" sap2010:WorkflowViewState.IdRef="Sequence_35">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         <x:Boolean x:Key="IsPinned">False</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_21">
+                    <Assign sap:VirtualizedContainerService.HintSize="746.4,60" sap2010:WorkflowViewState.IdRef="Assign_21">
                       <Assign.To>
                         <OutArgument x:TypeArguments="s:DateTime">[DateTime1]</OutArgument>
                       </Assign.To>
@@ -446,7 +445,7 @@
                     <DoWhile DisplayName="Do While" sap:VirtualizedContainerService.HintSize="746.4,1170.4" sap2010:WorkflowViewState.IdRef="DoWhile_2">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           <x:Boolean x:Key="IsPinned">False</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
@@ -547,7 +546,7 @@
                         </If>
                       </Sequence>
                     </DoWhile>
-                    <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_24">
+                    <Assign sap:VirtualizedContainerService.HintSize="746.4,60" sap2010:WorkflowViewState.IdRef="Assign_24">
                       <Assign.To>
                         <OutArgument x:TypeArguments="s:DateTime">[DateTime1]</OutArgument>
                       </Assign.To>
@@ -555,7 +554,7 @@
                         <InArgument x:TypeArguments="s:DateTime">[DateTime1.now]</InArgument>
                       </Assign.Value>
                     </Assign>
-                    <DoWhile DisplayName="Do While" sap:VirtualizedContainerService.HintSize="314.4,52.8" sap2010:WorkflowViewState.IdRef="DoWhile_3">
+                    <DoWhile DisplayName="Do While" sap:VirtualizedContainerService.HintSize="746.4,52.8" sap2010:WorkflowViewState.IdRef="DoWhile_3">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -659,7 +658,7 @@
                         </If>
                       </Sequence>
                     </DoWhile>
-                    <ui:Click ClickType="CLICK_SINGLE" DelayBefore="15000" DelayMS="10000" DisplayName="Click 'push button  Save'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_20" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                    <ui:Click ClickType="CLICK_SINGLE" DelayBefore="15000" DelayMS="10000" DisplayName="Click 'push button  Save'" sap:VirtualizedContainerService.HintSize="746.4,107.2" sap2010:WorkflowViewState.IdRef="Click_20" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                       <ui:Click.CursorPosition>
                         <ui:CursorPosition Position="Center">
                           <ui:CursorPosition.OffsetX>
