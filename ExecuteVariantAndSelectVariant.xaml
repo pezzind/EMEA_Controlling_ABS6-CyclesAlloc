@@ -359,7 +359,7 @@
                                                       <av:PointCollection x:Key="ConnectorLocation">200,820.9 250,820.9</av:PointCollection>
                                                     </scg:Dictionary>
                                                   </sap:WorkflowViewStateService.ViewState>
-                                                  <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type A Periodo" EmptyField="True" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="TypeInto_11" SendWindowMessages="False" SimulateType="False" Text="[datetime.Now.AddMonths(-1).ToString(&quot;MM&quot;)]">
+                                                  <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="True" DisplayName="Type A Periodo" EmptyField="True" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_11" SendWindowMessages="False" SimulateType="False" Text="[datetime.Now.AddMonths(-1).ToString(&quot;MM&quot;)]">
                                                     <ui:TypeInto.Target>
                                                       <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="bc500906b4eab01ff3e2f2ad360122d8" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance: Selection' /&gt;&lt;sap id='usr/ctxt$1PERIB' /&gt;" WaitForReady="INTERACTIVE" />
                                                     </ui:TypeInto.Target>
