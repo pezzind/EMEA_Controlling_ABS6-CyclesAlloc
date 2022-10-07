@@ -153,7 +153,7 @@
               </sap:WorkflowViewStateService.ViewState>
               <ui:UiElementExists DisplayName="Check If SAP Tree Exist" Exists="[SAPTreeExist]" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
                 <ui:UiElementExists.Target>
-                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="5854d95c224b0e9ef62191e2b38364be" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 760' /&gt;" TimeoutMS="1000" WaitForReady="INTERACTIVE" />
+                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="5854d95c224b0e9ef62191e2b38364be" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon *' /&gt;" TimeoutMS="1000" WaitForReady="INTERACTIVE" />
                 </ui:UiElementExists.Target>
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -193,7 +193,7 @@
                           </ui:CursorPosition>
                         </ui:ClickText.CursorPosition>
                         <ui:ClickText.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="e71ceeb6708212b134a19974d8955c27" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 760' /&gt;&lt;wnd ctrlid='100' title='SAP&amp;apos;s Advanced Treelist' cls='SAPTreeList' idx='1' /&gt;" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="e71ceeb6708212b134a19974d8955c27" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon *' /&gt;&lt;wnd ctrlid='100' title='SAP&amp;apos;s Advanced Treelist' cls='SAPTreeList' idx='1' /&gt;" WaitForReady="INTERACTIVE" />
                         </ui:ClickText.Target>
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -222,7 +222,7 @@
                               </ui:CursorPosition>
                             </ui:ClickText.CursorPosition>
                             <ui:ClickText.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="ab2110c8d665751ea1fb2cf877b5a62b" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 760' /&gt;&lt;wnd aaname='Footer' cls='AfxOleControl140' /&gt;&lt;wnd ctrlid='5002' title='myContainer' aaname='myContainer' /&gt;&lt;wnd ctrlid='1008' /&gt;" WaitForReady="INTERACTIVE" />
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="ab2110c8d665751ea1fb2cf877b5a62b" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon *' /&gt;&lt;wnd aaname='Footer' cls='AfxOleControl140' /&gt;&lt;wnd ctrlid='5002' title='myContainer' aaname='myContainer' /&gt;&lt;wnd ctrlid='1008' /&gt;" WaitForReady="INTERACTIVE" />
                             </ui:ClickText.Target>
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
