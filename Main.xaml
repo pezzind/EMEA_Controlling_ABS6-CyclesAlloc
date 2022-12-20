@@ -255,7 +255,7 @@
               <av:PointCollection x:Key="ConnectorLocation">290,344.6 290,393.6</av:PointCollection>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <TryCatch DisplayName="Try process" sap:VirtualizedContainerService.HintSize="1073,5191" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+          <TryCatch DisplayName="Try process" sap:VirtualizedContainerService.HintSize="1073,8735" sap2010:WorkflowViewState.IdRef="TryCatch_2">
             <TryCatch.Variables>
               <Variable x:TypeArguments="x:Boolean" Name="NoItemExists" />
             </TryCatch.Variables>
@@ -265,7 +265,7 @@
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
             <TryCatch.Try>
-              <Sequence sap:VirtualizedContainerService.HintSize="1035,4315" sap2010:WorkflowViewState.IdRef="Sequence_186">
+              <Sequence sap:VirtualizedContainerService.HintSize="1035,7859" sap2010:WorkflowViewState.IdRef="Sequence_186">
                 <Sequence.Variables>
                   <Variable x:TypeArguments="x:Boolean" Name="excelfileexist" />
                 </Sequence.Variables>
@@ -455,20 +455,20 @@
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
                 </ui:ForEach>
-                <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[excelDataTable]" DisplayName="For Each Row" sap:VirtualizedContainerService.HintSize="993,581" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+                <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[excelDataTable]" DisplayName="For Each Row" sap:VirtualizedContainerService.HintSize="993,4125" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
                   <ui:ForEachRow.Body>
                     <ActivityAction x:TypeArguments="sd:DataRow">
                       <ActivityAction.Argument>
                         <DelegateInArgument x:TypeArguments="sd:DataRow" Name="row" />
                       </ActivityAction.Argument>
-                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="959,466" sap2010:WorkflowViewState.IdRef="Sequence_188">
+                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="959,4010" sap2010:WorkflowViewState.IdRef="Sequence_188">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <Switch x:TypeArguments="x:String" DisplayName="Switch" Expression="[row(&quot;Status&quot;).ToString]" sap:VirtualizedContainerService.HintSize="917,283" sap2010:WorkflowViewState.IdRef="Switch`1_1">
+                        <Switch x:TypeArguments="x:String" DisplayName="Switch" Expression="[row(&quot;Status&quot;).ToString]" sap:VirtualizedContainerService.HintSize="917,3827" sap2010:WorkflowViewState.IdRef="Switch`1_1">
                           <sap:WorkflowViewStateService.ViewState>
                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                               <x:Boolean x:Key="IsPinned">False</x:Boolean>
@@ -1242,7 +1242,7 @@
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <umam:SendMail AttachmentsCollection="{x:Null}" Bcc="{x:Null}" ReplyTo="{x:Null}" Account="[mailAccount]" Body="[configMap(&quot;abs6.cyal.mail.summary.body&quot;)+&quot;File excel Path: &quot;+&quot;&lt;html&gt;&lt;a href=&quot;&quot;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&quot;&quot;&gt;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&lt;/a&gt;&lt;/html&gt;&quot;+vbnewline+HTMLTable]" Cc="[{configMap(&quot;abs6.cyal.mail.summary.recipientsCC&quot;)}]" DisplayName="Send Mail" From="[mailAccount]" sap:VirtualizedContainerService.HintSize="434,352" sap2010:WorkflowViewState.IdRef="SendMail_4" Importance="Normal" IsBodyHTML="False" IsDraft="False" Subject="[&quot;Allocazione Cicli &quot;+ date.Now.AddMonths(-1).ToString(&quot;MM_yyyy&quot;)]" To="[{configMap(&quot;abs6.cyal.mail.summary.recipientsTo&quot;).ToString}]">
+                        <umam:SendMail AttachmentsCollection="{x:Null}" Bcc="{x:Null}" ReplyTo="{x:Null}" Account="[mailAccount]" Body="[configMap(&quot;abs6.cyal.mail.summary.body&quot;)+&quot;File excel Path: &quot;+&quot;&lt;html&gt;&lt;a href=&quot;&quot;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&quot;&quot;&gt;&quot;+configMap(&quot;abs6.cyal.folder.path&quot;).ToString+ configMap(&quot;abs6.cyal.file.name&quot;)+datetime.Now.AddMonths(-1).ToString(&quot;yyyyMM&quot;)+&quot;.xlsx&quot;+&quot;&lt;/a&gt;&lt;/html&gt;&quot;+vbnewline+HTMLTable]" Cc="[{configMap(&quot;abs6.cyal.mail.summary.recipientsCC&quot;)}]" DisplayName="Send Mail" From="[mailAccount]" sap:VirtualizedContainerService.HintSize="434,352" sap2010:WorkflowViewState.IdRef="SendMail_4" Importance="Normal" IsBodyHTML="True" IsDraft="False" Subject="[&quot;Allocazione Cicli &quot;+ date.Now.AddMonths(-1).ToString(&quot;MM_yyyy&quot;)]" To="[{configMap(&quot;abs6.cyal.mail.summary.recipientsTo&quot;).ToString}]">
                           <umam:SendMail.Attachments>
                             <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
                           </umam:SendMail.Attachments>
