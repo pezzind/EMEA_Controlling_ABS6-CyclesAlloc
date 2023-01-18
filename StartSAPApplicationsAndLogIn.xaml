@@ -117,7 +117,7 @@
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <av:Point x:Key="ShapeLocation">200,117.5</av:Point>
           <av:Size x:Key="ShapeSize">200,51</av:Size>
-          <av:PointCollection x:Key="ConnectorLocation">300,170.3 300,198.5</av:PointCollection>
+          <av:PointCollection x:Key="ConnectorLocation">300,168.5 300,198.5</av:PointCollection>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:StartProcess Arguments="{x:Null}" WorkingDirectory="{x:Null}" DisplayName="Start Process" FileName="[in_SAPApplicationPath]" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="StartProcess_1">
@@ -149,7 +149,7 @@
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <av:Point x:Key="ShapeLocation">200,248.5</av:Point>
                   <av:Size x:Key="ShapeSize">200,51</av:Size>
-                  <av:PointCollection x:Key="ConnectorLocation">300,301.3 300,326.5 300.9,326.5</av:PointCollection>
+                  <av:PointCollection x:Key="ConnectorLocation">300,299.5 300,326.5</av:PointCollection>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
               <ui:UiElementExists DisplayName="Check If SAP Tree Exist" Exists="[SAPTreeExist]" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
@@ -169,7 +169,7 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       <av:Point x:Key="ShapeLocation">258.5,326.5</av:Point>
                       <av:Size x:Key="ShapeSize">83,87</av:Size>
-                      <av:PointCollection x:Key="FalseConnector">343.3,370.1 373.3,370.1 373.3,370 391.5,370</av:PointCollection>
+                      <av:PointCollection x:Key="FalseConnector">341.5,370 391.5,370</av:PointCollection>
                       <av:PointCollection x:Key="TrueConnector">258.5,370 130,370 130,404.5</av:PointCollection>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
@@ -179,7 +179,7 @@
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <av:Point x:Key="ShapeLocation">30,404.5</av:Point>
                           <av:Size x:Key="ShapeSize">200,51</av:Size>
-                          <av:PointCollection x:Key="ConnectorLocation">130,457.3 130,505.5</av:PointCollection>
+                          <av:PointCollection x:Key="ConnectorLocation">130,455.5 130,505.5</av:PointCollection>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
                       <ui:ClickText ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'Favorites'" FormattedText="False" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="ClickText_1" KeyModifiers="None" MouseButton="BTN_LEFT" Occurrence="1" SendWindowMessages="False" Text="Favorites">
@@ -215,7 +215,7 @@
                               <av:PointCollection x:Key="ConnectorLocation">230,531 270,531</av:PointCollection>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <ui:ClickText ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ClickType="CLICK_DOUBLE" DelayMS="30000" DisplayName="Click 'LUD'" FormattedText="False" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="ClickText_2" KeyModifiers="None" MouseButton="BTN_LEFT" Occurrence="1" SendWindowMessages="False" Text="[in_SAPSystem]">
+                          <ui:ClickText ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ClickType="CLICK_DOUBLE" DelayMS="30000" DisplayName="Click 'LUP/LUT/LUD'" FormattedText="False" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="ClickText_2" KeyModifiers="None" MouseButton="BTN_LEFT" Occurrence="1" SendWindowMessages="False" Text="[in_SAPSystem]">
                             <ui:ClickText.CursorPosition>
                               <ui:CursorPosition Position="Center">
                                 <ui:CursorPosition.OffsetX>
@@ -245,7 +245,7 @@
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <av:Point x:Key="ShapeLocation">270,501</av:Point>
                                   <av:Size x:Key="ShapeSize">262,60</av:Size>
-                                  <av:PointCollection x:Key="ConnectorLocation">391,561 391,591 390,591 390,634.5</av:PointCollection>
+                                  <av:PointCollection x:Key="ConnectorLocation">401,561 401,591 390,591 390,634.5</av:PointCollection>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
                               <Assign sap:VirtualizedContainerService.HintSize="262,60" sap2010:WorkflowViewState.IdRef="Assign_2">
@@ -267,7 +267,7 @@
                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                       <av:Point x:Key="ShapeLocation">290,634.5</av:Point>
                                       <av:Size x:Key="ShapeSize">200,51</av:Size>
-                                      <av:PointCollection x:Key="ConnectorLocation">390,687.3 390,717.3 385.041666666667,717.3 385.041666666667,756.02</av:PointCollection>
+                                      <av:PointCollection x:Key="ConnectorLocation">390,685.5 390,715.5 385.141666666667,715.5 385.141666666667,756.02</av:PointCollection>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
                                   <ui:UiElementExists DisplayName="Element Exists 'LogIn Tab'" Exists="[LogInTab]" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
@@ -368,7 +368,7 @@
                                                           <av:Size x:Key="ShapeSize">200,51</av:Size>
                                                         </scg:Dictionary>
                                                       </sap:WorkflowViewStateService.ViewState>
-                                                      <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" AlterIfDisabled="True" ClickBeforeTyping="True" DisplayName="Type Enter" EmptyField="False" sap:VirtualizedContainerService.HintSize="200,51" sap2010:WorkflowViewState.IdRef="TypeInto_4" SendWindowMessages="False" SimulateType="False" Text="%[k(enter)]">
+                                                      <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" Activate="True" AlterIfDisabled="True" ClickBeforeTyping="True" DelayMS="30000" DisplayName="Type Enter" EmptyField="False" sap:VirtualizedContainerService.HintSize="334,134" sap2010:WorkflowViewState.IdRef="TypeInto_4" SendWindowMessages="False" SimulateType="False" Text="%[k(enter)]">
                                                         <ui:TypeInto.Target>
                                                           <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="e78354b8-44ca-4826-9bf8-7cb45c3b6541" InformativeScreenshot="636878cbf87f777dd686b790b4563a41" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='SAP' /&gt;&lt;sap id='usr/txtRSYST-LANGU' /&gt;" WaitForReady="INTERACTIVE">
                                                             <ui:Target.TimeoutMS>
@@ -396,7 +396,7 @@
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <av:Point x:Key="ShapeLocation">479.641666666667,769.52</av:Point>
                                               <av:Size x:Key="ShapeSize">262,60</av:Size>
-                                              <av:PointCollection x:Key="ConnectorLocation">721.641666666667,799.52 879,799.52 879,826.5</av:PointCollection>
+                                              <av:PointCollection x:Key="ConnectorLocation">741.641666666667,799.52 857,799.52 857,826.5</av:PointCollection>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
                                           <Assign sap:VirtualizedContainerService.HintSize="262,60" sap2010:WorkflowViewState.IdRef="Assign_3">
