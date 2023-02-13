@@ -1,0 +1,80 @@
+Opening file '\\LRRBTUIPFSP100\Profiles\uipath_20\Desktop\Video_03-19-2022_05.39.53.fbr'...
+File 'binary.dat', start sector 3, size 0
+File 'bootsector.sys', start sector 0, size 0
+File 'catalog.sys', start sector 1, size 4
+File 'cursors.dat', start sector 5, size 0
+File 'events.dat', start sector 4, size 0
+File 'frames.dat', start sector 6, size 2252
+File 'keyframes.dat', start sector 9, size 0
+File 'video1.dat', start sector 10, size 0
+File 'video1.idx', start sector 11, size 0
+Error in sectors table for file binary.dat
+Error in sectors table for file cursors.dat
+Error in sectors table for file events.dat
+Error in sectors table for file keyframes.dat
+Error in sectors table for file video1.dat
+Error in sectors table for file video1.idx
+Files sectors tables have been created:
+File 'binary.dat' has 1045 sectors
+File 'cursors.dat' has 130 sectors
+File 'events.dat' has 7 sectors
+File 'frames.dat' has 3 sectors
+File 'keyframes.dat' has 2 sectors
+File 'video1.dat' has 242250 sectors
+File 'video1.idx' has 349 sectors
+Destination FBR file has been created.
+Some files have knwon sectors and we can try to recover these files:
+Trying to recover 'binary.dat'...
+20 blocks have been recovered.
+Trying to recover 'cursors.dat'...
+1444 blocks have been recovered.
+Trying to recover 'events.dat'...
+17 blocks have been recovered.
+Trying to recover 'frames.dat'...
+3 blocks have been recovered.
+Trying to recover 'keyframes.dat'...
+Trying to recover 'video1.dat'...
+2428 blocks have been recovered.
+Trying to recover 'video1.idx'...
+4304 blocks have been recovered.
+6 files have been recovered.
+Opening file '\\LRRBTUIPFSP100\Profiles\uipath_20\Desktop\Video_03-19-2022_05.39.53.fbr'...
+File 'binary.dat', start sector 3, size 0
+File 'bootsector.sys', start sector 0, size 0
+File 'catalog.sys', start sector 1, size 4
+File 'cursors.dat', start sector 5, size 0
+File 'events.dat', start sector 4, size 0
+File 'frames.dat', start sector 6, size 2252
+File 'keyframes.dat', start sector 9, size 0
+File 'video1.dat', start sector 10, size 0
+File 'video1.idx', start sector 11, size 0
+Error in sectors table for file binary.dat
+Error in sectors table for file cursors.dat
+Error in sectors table for file events.dat
+Error in sectors table for file keyframes.dat
+Error in sectors table for file video1.dat
+Error in sectors table for file video1.idx
+Files sectors tables have been created:
+File 'binary.dat' has 1045 sectors
+File 'cursors.dat' has 130 sectors
+File 'events.dat' has 7 sectors
+File 'frames.dat' has 3 sectors
+File 'keyframes.dat' has 2 sectors
+File 'video1.dat' has 242250 sectors
+File 'video1.idx' has 349 sectors
+Destination FBR file has been created.
+Some files have knwon sectors and we can try to recover these files:
+Trying to recover 'binary.dat'...
+20 blocks have been recovered.
+Trying to recover 'cursors.dat'...
+1444 blocks have been recovered.
+Trying to recover 'events.dat'...
+17 blocks have been recovered.
+Trying to recover 'frames.dat'...
+3 blocks have been recovered.
+Trying to recover 'keyframes.dat'...
+Trying to recover 'video1.dat'...
+2428 blocks have been recovered.
+Trying to recover 'video1.idx'...
+4304 blocks have been recovered.
+6 files have been recovered.
