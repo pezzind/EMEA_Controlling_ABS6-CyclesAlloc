@@ -27,7 +27,7 @@
   <VisualBasic.Settings>
     <x:Null />
   </VisualBasic.Settings>
-  <sap:VirtualizedContainerService.HintSize>1134,917</sap:VirtualizedContainerService.HintSize>
+  <sap:VirtualizedContainerService.HintSize>1054,917</sap:VirtualizedContainerService.HintSize>
   <sap2010:WorkflowViewState.IdRef>Main_1</sap2010:WorkflowViewState.IdRef>
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
@@ -63,7 +63,7 @@
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
-    <scg:List x:TypeArguments="AssemblyReference" Capacity="32">
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="64">
       <AssemblyReference>System.Activities</AssemblyReference>
       <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
       <AssemblyReference>mscorlib</AssemblyReference>
@@ -95,6 +95,17 @@
       <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
       <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
       <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
     </scg:List>
   </TextExpression.ReferencesForImplementation>
   <Flowchart DisplayName="Allocazione Cicli" sap:VirtualizedContainerService.HintSize="1064,852" sap2010:WorkflowViewState.IdRef="Flowchart_1">
@@ -114,9 +125,9 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <Flowchart.StartNode>
-      <x:Reference>__ReferenceID15</x:Reference>
+      <x:Reference>__ReferenceID16</x:Reference>
     </Flowchart.StartNode>
-    <FlowStep x:Name="__ReferenceID15" sap2010:WorkflowViewState.IdRef="FlowStep_5">
+    <FlowStep x:Name="__ReferenceID16" sap2010:WorkflowViewState.IdRef="FlowStep_5">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <av:Point x:Key="ShapeLocation">260,104</av:Point>
@@ -152,7 +163,7 @@
               <av:PointCollection x:Key="ConnectorLocation">360,246 360,288.5</av:PointCollection>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SapLogonAndSapLogin.xaml - Invoke Workflow File" sap:VirtualizedContainerService.HintSize="334,113" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_16" UnSafe="False" WorkflowFileName="SapLogonAndSapLogin.xaml">
+          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SapLogonAndSapLogin.xaml - Invoke Workflow File" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_16" UnSafe="False" WorkflowFileName="SapLogonAndSapLogin.xaml">
             <ui:InvokeWorkflowFile.Arguments>
               <InArgument x:TypeArguments="x:String" x:Key="in_SAPSystem">
                 <VisualBasicValue x:TypeArguments="x:String" ExpressionText="in_SAPSystem" />
@@ -162,6 +173,9 @@
               </InArgument>
               <InArgument x:TypeArguments="ss:SecureString" x:Key="in_SAPPassword">
                 <VisualBasicValue x:TypeArguments="ss:SecureString" ExpressionText="in_SAPPassword" />
+              </InArgument>
+              <InArgument x:TypeArguments="x:String" x:Key="in_SAPApplicationPath">
+                <VisualBasicValue x:TypeArguments="x:String" ExpressionText="in_SAPApplicationPath" />
               </InArgument>
             </ui:InvokeWorkflowFile.Arguments>
           </ui:InvokeWorkflowFile>
@@ -237,7 +251,7 @@
                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
-                                <Assign sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                <Assign sap:VirtualizedContainerService.HintSize="338,61" sap2010:WorkflowViewState.IdRef="Assign_1">
                                   <Assign.To>
                                     <OutArgument x:TypeArguments="x:Boolean">[out_RecordingStatus]</OutArgument>
                                   </Assign.To>
@@ -245,7 +259,7 @@
                                     <InArgument x:TypeArguments="x:Boolean">[RecordingStatus]</InArgument>
                                   </Assign.Value>
                                 </Assign>
-                                <ui:CloseApplication ContinueOnError="True" DisplayName="Close Application" sap:VirtualizedContainerService.HintSize="314.4,68.8" sap2010:WorkflowViewState.IdRef="CloseApplication_1">
+                                <ui:CloseApplication ContinueOnError="True" DisplayName="Close Application" sap:VirtualizedContainerService.HintSize="338,87" sap2010:WorkflowViewState.IdRef="CloseApplication_1">
                                   <ui:CloseApplication.Target>
                                     <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6fdfce2c-7e7d-4979-9b26-3db19d5c5e6b" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon *' /&gt;" WaitForReady="INTERACTIVE">
                                       <ui:Target.TimeoutMS>
@@ -268,7 +282,7 @@
                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                   <av:Point x:Key="ShapeLocation">260,604.02</av:Point>
                                   <av:Size x:Key="ShapeSize">200,52</av:Size>
-                                  <av:PointCollection x:Key="ConnectorLocation">460,630.02 490,630.02 490,153.6 640,153.6 640,183.6</av:PointCollection>
+                                  <av:PointCollection x:Key="ConnectorLocation">460,630.02 490,630.02 490,209.6 540,209.6</av:PointCollection>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
                               <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke SelectLayout workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_15" UnSafe="False" WorkflowFileName="SelectLayout.xaml">
@@ -340,83 +354,100 @@
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <av:Point x:Key="ShapeLocation">540,503.6</av:Point>
                                                   <av:Size x:Key="ShapeSize">200,52</av:Size>
-                                                  <av:PointCollection x:Key="ConnectorLocation">640,555.6 640,603.6</av:PointCollection>
+                                                  <av:PointCollection x:Key="ConnectorLocation">640,555.6 640,594</av:PointCollection>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke StartSAPApplicationsAndLogIn workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_9" UnSafe="False" WorkflowFileName="StartSAPApplicationsAndLogIn.xaml">
-                                                <ui:InvokeWorkflowFile.Arguments>
-                                                  <InArgument x:TypeArguments="x:String" x:Key="in_SAPApplicationPath">[in_SAPApplicationPath]</InArgument>
-                                                  <InArgument x:TypeArguments="x:String" x:Key="in_SAPUsername">[in_SAPUsername]</InArgument>
-                                                  <InArgument x:TypeArguments="ss:SecureString" x:Key="in_SAPPassword">[in_SAPPassword]</InArgument>
-                                                  <InArgument x:TypeArguments="x:String" x:Key="in_SAPSystem">[in_SAPSystem]</InArgument>
-                                                </ui:InvokeWorkflowFile.Arguments>
-                                              </ui:InvokeWorkflowFile>
+                                              <ui:CommentOut sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+                                                <ui:CommentOut.Body>
+                                                  <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="400,224" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke StartSAPApplicationsAndLogIn workflow" sap:VirtualizedContainerService.HintSize="338,113" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_9" UnSafe="False" WorkflowFileName="StartSAPApplicationsAndLogIn.xaml">
+                                                      <ui:InvokeWorkflowFile.Arguments>
+                                                        <InArgument x:TypeArguments="x:String" x:Key="in_SAPApplicationPath">[in_SAPApplicationPath]</InArgument>
+                                                        <InArgument x:TypeArguments="x:String" x:Key="in_SAPUsername">[in_SAPUsername]</InArgument>
+                                                        <InArgument x:TypeArguments="ss:SecureString" x:Key="in_SAPPassword">[in_SAPPassword]</InArgument>
+                                                        <InArgument x:TypeArguments="x:String" x:Key="in_SAPSystem">[in_SAPSystem]</InArgument>
+                                                      </ui:InvokeWorkflowFile.Arguments>
+                                                    </ui:InvokeWorkflowFile>
+                                                  </Sequence>
+                                                </ui:CommentOut.Body>
+                                              </ui:CommentOut>
                                               <FlowStep.Next>
-                                                <FlowStep x:Name="__ReferenceID6">
+                                                <FlowStep x:Name="__ReferenceID15">
                                                   <sap:WorkflowViewStateService.ViewState>
                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                      <av:Point x:Key="ShapeLocation">540,603.6</av:Point>
+                                                      <av:Point x:Key="ShapeLocation">540,594</av:Point>
                                                       <av:Size x:Key="ShapeSize">200,52</av:Size>
-                                                      <av:PointCollection x:Key="ConnectorLocation">640,655.6 640,685.6 800,685.6 800,209.6 830,209.6</av:PointCollection>
+                                                      <av:PointCollection x:Key="ConnectorLocation">640,646 640,660 780,660 780,210 810,210</av:PointCollection>
                                                     </scg:Dictionary>
                                                   </sap:WorkflowViewStateService.ViewState>
-                                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke ExecuteTransactionAndSelectVariant workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_10" UnSafe="False" WorkflowFileName="ExecuteTransactionAndSelectVariant.xaml">
+                                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="SapLogonAndSapLogin.xaml - Invoke Workflow File" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_17" UnSafe="False" WorkflowFileName="SapLogonAndSapLogin.xaml">
                                                     <ui:InvokeWorkflowFile.Arguments>
-                                                      <InArgument x:TypeArguments="x:String" x:Key="in_Transaction">[in_Transaction2]</InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_SAPSystem">
+                                                        <VisualBasicValue x:TypeArguments="x:String" ExpressionText="in_SAPSystem" />
+                                                      </InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_SAPUsername">
+                                                        <VisualBasicValue x:TypeArguments="x:String" ExpressionText="in_SAPUsername" />
+                                                      </InArgument>
+                                                      <InArgument x:TypeArguments="ss:SecureString" x:Key="in_SAPPassword">
+                                                        <VisualBasicValue x:TypeArguments="ss:SecureString" ExpressionText="in_SAPPassword" />
+                                                      </InArgument>
+                                                      <InArgument x:TypeArguments="x:String" x:Key="in_SAPApplicationPath">
+                                                        <VisualBasicValue x:TypeArguments="x:String" ExpressionText="in_SAPApplicationPath" />
+                                                      </InArgument>
                                                     </ui:InvokeWorkflowFile.Arguments>
                                                   </ui:InvokeWorkflowFile>
                                                   <FlowStep.Next>
-                                                    <FlowStep x:Name="__ReferenceID8">
+                                                    <FlowStep x:Name="__ReferenceID6">
                                                       <sap:WorkflowViewStateService.ViewState>
                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                          <av:Point x:Key="ShapeLocation">830,183.6</av:Point>
+                                                          <av:Point x:Key="ShapeLocation">810,184</av:Point>
                                                           <av:Size x:Key="ShapeSize">200,52</av:Size>
-                                                          <av:PointCollection x:Key="ConnectorLocation">930,235.6 930,283.6</av:PointCollection>
+                                                          <av:PointCollection x:Key="ConnectorLocation">910,236 910,294</av:PointCollection>
                                                         </scg:Dictionary>
                                                       </sap:WorkflowViewStateService.ViewState>
-                                                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke CompileSecondTransactionsFields workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_11" UnSafe="False" WorkflowFileName="CompileSecondTransactionFields.xaml">
+                                                      <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke ExecuteTransactionAndSelectVariant workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_10" UnSafe="False" WorkflowFileName="ExecuteTransactionAndSelectVariant.xaml">
                                                         <ui:InvokeWorkflowFile.Arguments>
-                                                          <InArgument x:TypeArguments="x:String" x:Key="in_Variant">[in_Variant]</InArgument>
+                                                          <InArgument x:TypeArguments="x:String" x:Key="in_Transaction">[in_Transaction2]</InArgument>
                                                         </ui:InvokeWorkflowFile.Arguments>
                                                       </ui:InvokeWorkflowFile>
                                                       <FlowStep.Next>
-                                                        <FlowStep x:Name="__ReferenceID9">
+                                                        <FlowStep x:Name="__ReferenceID8">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                              <av:Point x:Key="ShapeLocation">830,283.6</av:Point>
+                                                              <av:Point x:Key="ShapeLocation">810,294</av:Point>
                                                               <av:Size x:Key="ShapeSize">200,52</av:Size>
-                                                              <av:PointCollection x:Key="ConnectorLocation">930,335.6 930,386.4</av:PointCollection>
+                                                              <av:PointCollection x:Key="ConnectorLocation">910,346 910,394</av:PointCollection>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Workflow CreateAndCopyTable" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_13" UnSafe="False" WorkflowFileName="CreateAndCopyTable.xaml">
+                                                          <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke CompileSecondTransactionsFields workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_11" UnSafe="False" WorkflowFileName="CompileSecondTransactionFields.xaml">
                                                             <ui:InvokeWorkflowFile.Arguments>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_FileName">[in_FileName]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_SheetName">[in_SheetName]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_PivotTablesColumnName">[PivotTablesColumnName]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_FolderPath">[in_FolderPath]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_CostElemValue">[in_CostElementValue]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_ValutaValue">[in_ValutaValue]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_QuantitaValue">[in_QuantitaValue]</InArgument>
-                                                              <InArgument x:TypeArguments="x:String" x:Key="in_CCostValue">[in_CCostValue]</InArgument>
+                                                              <InArgument x:TypeArguments="x:String" x:Key="in_Variant">[in_Variant]</InArgument>
                                                             </ui:InvokeWorkflowFile.Arguments>
-                                                            <sap:WorkflowViewStateService.ViewState>
-                                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                              </scg:Dictionary>
-                                                            </sap:WorkflowViewStateService.ViewState>
                                                           </ui:InvokeWorkflowFile>
                                                           <FlowStep.Next>
-                                                            <FlowStep x:Name="__ReferenceID10">
+                                                            <FlowStep x:Name="__ReferenceID9">
                                                               <sap:WorkflowViewStateService.ViewState>
                                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                                  <av:Point x:Key="ShapeLocation">830,386.4</av:Point>
+                                                                  <av:Point x:Key="ShapeLocation">810,394</av:Point>
                                                                   <av:Size x:Key="ShapeSize">200,52</av:Size>
+                                                                  <av:PointCollection x:Key="ConnectorLocation">910,446 910,504</av:PointCollection>
                                                                 </scg:Dictionary>
                                                               </sap:WorkflowViewStateService.ViewState>
-                                                              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke PasteTableOnSap workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_14" UnSafe="False" WorkflowFileName="PasteTableOnSap.xaml">
+                                                              <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke Workflow CreateAndCopyTable" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_13" UnSafe="False" WorkflowFileName="CreateAndCopyTable.xaml">
                                                                 <ui:InvokeWorkflowFile.Arguments>
-                                                                  <OutArgument x:TypeArguments="x:String" x:Key="out_DocumentNumber">[out_DocumentNumber]</OutArgument>
-                                                                  <InArgument x:TypeArguments="x:String" x:Key="In_WritingStatusSAP">[In_WritingStatusSAP]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_FileName">[in_FileName]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_SheetName">[in_SheetName]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_PivotTablesColumnName">[PivotTablesColumnName]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_FolderPath">[in_FolderPath]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_CostElemValue">[in_CostElementValue]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_ValutaValue">[in_ValutaValue]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_QuantitaValue">[in_QuantitaValue]</InArgument>
+                                                                  <InArgument x:TypeArguments="x:String" x:Key="in_CCostValue">[in_CCostValue]</InArgument>
                                                                 </ui:InvokeWorkflowFile.Arguments>
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -424,6 +455,27 @@
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
                                                               </ui:InvokeWorkflowFile>
+                                                              <FlowStep.Next>
+                                                                <FlowStep x:Name="__ReferenceID10">
+                                                                  <sap:WorkflowViewStateService.ViewState>
+                                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                      <av:Point x:Key="ShapeLocation">810,504</av:Point>
+                                                                      <av:Size x:Key="ShapeSize">200,52</av:Size>
+                                                                    </scg:Dictionary>
+                                                                  </sap:WorkflowViewStateService.ViewState>
+                                                                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke PasteTableOnSap workflow" sap:VirtualizedContainerService.HintSize="200,52" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_14" UnSafe="False" WorkflowFileName="PasteTableOnSap.xaml">
+                                                                    <ui:InvokeWorkflowFile.Arguments>
+                                                                      <OutArgument x:TypeArguments="x:String" x:Key="out_DocumentNumber">[out_DocumentNumber]</OutArgument>
+                                                                      <InArgument x:TypeArguments="x:String" x:Key="In_WritingStatusSAP">[In_WritingStatusSAP]</InArgument>
+                                                                    </ui:InvokeWorkflowFile.Arguments>
+                                                                    <sap:WorkflowViewStateService.ViewState>
+                                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                                      </scg:Dictionary>
+                                                                    </sap:WorkflowViewStateService.ViewState>
+                                                                  </ui:InvokeWorkflowFile>
+                                                                </FlowStep>
+                                                              </FlowStep.Next>
                                                             </FlowStep>
                                                           </FlowStep.Next>
                                                         </FlowStep>
@@ -468,5 +520,6 @@
     <x:Reference>__ReferenceID12</x:Reference>
     <x:Reference>__ReferenceID13</x:Reference>
     <x:Reference>__ReferenceID14</x:Reference>
+    <x:Reference>__ReferenceID15</x:Reference>
   </Flowchart>
 </Activity>
