@@ -7,15 +7,15 @@
     "UiPath.Mail.Activities": "[1.18.2]",
     "UiPath.MicrosoftOffice365.Activities": "[2.0.1]",
     "UiPath.PDF.Activities": "3.12.0-preview",
-    "UiPath.System.Activities": "[22.10.4]",
-    "UiPath.UIAutomation.Activities": "[23.1.0-preview]",
-    "UiPath.WebAPI.Activities": "1.13.3"
+    "UiPath.System.Activities": "[23.10.3]",
+    "UiPath.UIAutomation.Activities": "[23.10.8]",
+    "UiPath.WebAPI.Activities": "1.18.0"
   },
   "webServices": [],
   "entitiesStores": [],
   "schemaVersion": "4.0",
   "studioVersion": "22.4.3.0",
-  "projectVersion": "3.0.3",
+  "projectVersion": "3.0.4",
   "runtimeOptions": {
     "autoDispose": false,
     "netFrameworkLazyLoading": false,
@@ -23,6 +23,7 @@
     "isAttended": false,
     "requiresUserInteraction": true,
     "supportsPersistence": false,
+    "workflowSerialization": "DataContract",
     "excludedLoggedData": [
       "Private:*",
       "*password*"

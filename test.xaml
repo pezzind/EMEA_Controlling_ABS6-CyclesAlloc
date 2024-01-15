@@ -1,57 +1,62 @@
-<Activity mc:Ignorable="sap sap2010" x:Class="test" mva:VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="738.4,2675.2" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+<Activity mc:Ignorable="sap sap2010" x:Class="test" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="738.4,2675.2" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
   <TextExpression.NamespacesForImplementation>
     <sco:Collection x:TypeArguments="x:String">
-      <x:String>System.Activities</x:String>
-      <x:String>System.Activities.Statements</x:String>
-      <x:String>System.Activities.Expressions</x:String>
-      <x:String>System.Activities.Validation</x:String>
-      <x:String>System.Activities.XamlIntegration</x:String>
       <x:String>Microsoft.VisualBasic</x:String>
       <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>Microsoft.VisualBasic.CompilerServices</x:String>
       <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
       <x:String>System.Collections</x:String>
       <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
       <x:String>System.Data</x:String>
       <x:String>System.Diagnostics</x:String>
       <x:String>System.Drawing</x:String>
       <x:String>System.IO</x:String>
       <x:String>System.Linq</x:String>
       <x:String>System.Net.Mail</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Windows.Markup</x:String>
       <x:String>System.Xml</x:String>
       <x:String>System.Xml.Linq</x:String>
-      <x:String>UiPath.Core</x:String>
-      <x:String>System.Windows.Markup</x:String>
-      <x:String>UiPath.Core.Activities</x:String>
-      <x:String>System.Text.RegularExpressions</x:String>
-      <x:String>Microsoft.VisualBasic.CompilerServices</x:String>
       <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
     <sco:Collection x:TypeArguments="AssemblyReference">
-      <AssemblyReference>System.Activities</AssemblyReference>
       <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
       <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
       <AssemblyReference>System.Data</AssemblyReference>
       <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
-      <AssemblyReference>System</AssemblyReference>
       <AssemblyReference>System.Drawing</AssemblyReference>
-      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
       <AssemblyReference>System.Xml</AssemblyReference>
       <AssemblyReference>System.Xml.Linq</AssemblyReference>
-      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
-      <AssemblyReference>PresentationFramework</AssemblyReference>
-      <AssemblyReference>WindowsBase</AssemblyReference>
-      <AssemblyReference>PresentationCore</AssemblyReference>
-      <AssemblyReference>System.Xaml</AssemblyReference>
-      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
-      <AssemblyReference>System.ServiceModel</AssemblyReference>
       <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
       <AssemblyReference>UiPath.Mail</AssemblyReference>
-      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
-      <AssemblyReference>System.Data.Entity</AssemblyReference>
-      <AssemblyReference>System.ValueTuple</AssemblyReference>
-      <AssemblyReference>System.Runtime.WindowsRuntime</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <Sequence sap:VirtualizedContainerService.HintSize="698.4,2595.2" sap2010:WorkflowViewState.IdRef="Sequence_5">
@@ -95,7 +100,11 @@
                   </sap:WorkflowViewStateService.ViewState>
                   <ui:TakeScreenshot WaitBefore="{x:Null}" DisplayName="Take Screenshot 'GuiLabel'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="TakeScreenshot_1" Screenshot="[Img_A]">
                     <ui:TakeScreenshot.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="3da9eca6103b95e34655fd5c257090d9" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE" />
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="89bf2ddf-c390-4d77-a596-f66f2eee64c7" InformativeScreenshot="3da9eca6103b95e34655fd5c257090d9" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap id='usr' /&gt;" WaitForReady="INTERACTIVE">
+                        <ui:Target.TimeoutMS>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </ui:Target.TimeoutMS>
+                      </ui:Target>
                     </ui:TakeScreenshot.Target>
                   </ui:TakeScreenshot>
                   <ui:SaveImage DisplayName="Save Image" FileName="\\LRRBTUIPFSP100\Profiles\uipath_20\Desktop\New folder\Untitled.jpg" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="SaveImage_1" Image="[Img_A]" />
@@ -135,11 +144,15 @@
                         </sap:WorkflowViewStateService.ViewState>
                         <ui:SendHotkey DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" Activate="True" ClickBeforeTyping="False" DelayMS="2000" DisplayName="Send Hotkey" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,117.6" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="f5" KeyModifiers="Shift" SendWindowMessages="False" SpecialKey="True">
                           <ui:SendHotkey.Target>
-                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" TimeoutMS="{x:Null}" WaitForReady="INTERACTIVE" />
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="6f03de80-7fef-411c-8816-8f03e80cb0b2" WaitForReady="INTERACTIVE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
                           </ui:SendHotkey.Target>
                         </ui:SendHotkey>
                       </Sequence>
-                      <ui:Click DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="2000" DisplayName="Click 'GuiButton  ICON_ATTA'" sap:VirtualizedContainerService.HintSize="336.8,107.2" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                      <ui:Click DelayBefore="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DelayMS="2000" DisplayName="Click 'GuiButton  ICON_ATTA'" sap:VirtualizedContainerService.HintSize="336.8,107.2" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                         <ui:Click.CursorPosition>
                           <ui:CursorPosition Position="Center">
                             <ui:CursorPosition.OffsetX>
@@ -151,7 +164,11 @@
                           </ui:CursorPosition>
                         </ui:Click.CursorPosition>
                         <ui:Click.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="5445c9dfc736b61284860a18dd3f2c63" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Send with Note' /&gt;&lt;sap id='usr/subSENDSCREEN:SAPLSO04:1010/btnICON_ATTA' /&gt;" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="fe7e6f4a-f929-4d08-86f4-24a9f4905e8c" InformativeScreenshot="5445c9dfc736b61284860a18dd3f2c63" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Send with Note' /&gt;&lt;sap id='usr/subSENDSCREEN:SAPLSO04:1010/btnICON_ATTA' /&gt;" WaitForReady="INTERACTIVE">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                          </ui:Target>
                         </ui:Click.Target>
                       </ui:Click>
                     </Sequence>
@@ -176,7 +193,7 @@
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <ui:Click DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="1000" DisplayName="Click 'GuiButton  ICON_ATTA'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                      <ui:Click DelayBefore="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DelayMS="1000" DisplayName="Click 'GuiButton  ICON_ATTA'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                         <ui:Click.CursorPosition>
                           <ui:CursorPosition Position="Center">
                             <ui:CursorPosition.OffsetX>
@@ -188,10 +205,14 @@
                           </ui:CursorPosition>
                         </ui:Click.CursorPosition>
                         <ui:Click.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="4e4480905956133406f5576679f81cc8" Selector="&lt;sap id='usr/tabsSO33_TAB1/tabpTAB4' /&gt;" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8c3f5521-b5e8-4897-8b98-1352ddf3b533" InformativeScreenshot="4e4480905956133406f5576679f81cc8" Selector="&lt;sap id='usr/tabsSO33_TAB1/tabpTAB4' /&gt;" WaitForReady="INTERACTIVE">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                          </ui:Target>
                         </ui:Click.Target>
                       </ui:Click>
-                      <ui:Click DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="1000" DisplayName="Click 'GuiButton  ICON_ATTA'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_3" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                      <ui:Click DelayBefore="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DelayMS="1000" DisplayName="Click 'GuiButton  ICON_ATTA'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_3" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                         <ui:Click.CursorPosition>
                           <ui:CursorPosition Position="Center">
                             <ui:CursorPosition.OffsetX>
@@ -203,7 +224,11 @@
                           </ui:CursorPosition>
                         </ui:Click.CursorPosition>
                         <ui:Click.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="9806ac587c3098feb28bc35f91c4f2f3" Selector="&lt;sap colName='OBJTP_ICON' id='usr/tabsSO33_TAB1/tabpTAB4/ssubSUB1:SAPLSO33:1400/cntlATT_GRID_CONTROL/shellcont/shell' tableRow='0' /&gt;" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="ed4bf23d-347c-4a7a-ac59-daa13bbf0856" InformativeScreenshot="9806ac587c3098feb28bc35f91c4f2f3" Selector="&lt;sap colName='OBJTP_ICON' id='usr/tabsSO33_TAB1/tabpTAB4/ssubSUB1:SAPLSO33:1400/cntlATT_GRID_CONTROL/shellcont/shell' tableRow='0' /&gt;" WaitForReady="INTERACTIVE">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                          </ui:Target>
                         </ui:Click.Target>
                       </ui:Click>
                       <ui:ClickImage ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="2000" DisplayName="Click Image 'saplogon.exe Change'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="ClickImage_1" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False">
@@ -218,10 +243,14 @@
                           </ui:CursorPosition>
                         </ui:ClickImage.CursorPosition>
                         <ui:ClickImage.Image>
-                          <ui:ImageTarget Image="{x:Null}" Accuracy="0.7" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAYCAYAAAACqyaBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHOSURBVEhL1dbPSgJRGAVwH6S3aN+mTQ+RuxZBtXQRQS0ibFO0KIokxVrUIoqgoEXSJqJo0yKpECwUbDDKpKQ/6pzuuXGH8c5tnKDB+uCAc/nm/K4rjRyeZtGpRM5yZXQqfwN/tdawsjiBgYHBUEODVgu+MDeG7Y047Pcb4KOA3qlNRPpn2oZ73A8SdtOg1YKPDA+hWlyF/VECmi+yOH2YaxvucT9I2E2DlhFH/Q6oHTm4PnO7WScOLvaj0agnPG+J6PbHG2W5GAouun1xu16Uiwp3Y3oc3DCmS7DbH3+/Bp4PAn1zv3Hj8gKik93f4k/Ea8dAdSfQN+f0xPpk/EbiopPdNIx4pZCG/ZwBKusenGeeiCEcz3T7XkLiYp/dNP4frgA9xFX4rM+v4W7IndG9Lhl+1i/w9/GH25RY2AceU15cnLHUFPcl+KyPxMX77KZhxO/zSdjVrfBw0U3DiFu5BJoarsIzT8QoXF3ENApnNw0jXrpaQvPpCw/yk8rxQ9U4uOimYcQLF/MOHigBx43TMOL581k0KuLPgY5oYdlPw/fYTcOIZ0+mUbPW8WYlfGMqbxe+x24aHnx5fhzJxRgujidxeToVSthNg9ZZroxPtOYYaVDNFikAAAAASUVORK5CYII=" />
+                          <ui:ImageTarget Image="{x:Null}" Accuracy="0.7" Profile="Basic" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAB8AAAAYCAYAAAACqyaBAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAHOSURBVEhL1dbPSgJRGAVwH6S3aN+mTQ+RuxZBtXQRQS0ibFO0KIokxVrUIoqgoEXSJqJo0yKpECwUbDDKpKQ/6pzuuXGH8c5tnKDB+uCAc/nm/K4rjRyeZtGpRM5yZXQqfwN/tdawsjiBgYHBUEODVgu+MDeG7Y047Pcb4KOA3qlNRPpn2oZ73A8SdtOg1YKPDA+hWlyF/VECmi+yOH2YaxvucT9I2E2DlhFH/Q6oHTm4PnO7WScOLvaj0agnPG+J6PbHG2W5GAouun1xu16Uiwp3Y3oc3DCmS7DbH3+/Bp4PAn1zv3Hj8gKik93f4k/Ea8dAdSfQN+f0xPpk/EbiopPdNIx4pZCG/ZwBKusenGeeiCEcz3T7XkLiYp/dNP4frgA9xFX4rM+v4W7IndG9Lhl+1i/w9/GH25RY2AceU15cnLHUFPcl+KyPxMX77KZhxO/zSdjVrfBw0U3DiFu5BJoarsIzT8QoXF3ENApnNw0jXrpaQvPpCw/yk8rxQ9U4uOimYcQLF/MOHigBx43TMOL581k0KuLPgY5oYdlPw/fYTcOIZ0+mUbPW8WYlfGMqbxe+x24aHnx5fhzJxRgujidxeToVSthNg9ZZroxPtOYYaVDNFikAAAAASUVORK5CYII=" />
                         </ui:ClickImage.Image>
                         <ui:ClickImage.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" TimeoutMS="{x:Null}" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="2e25309e-f7d3-4080-bcce-10aee5ee480a" WaitForReady="INTERACTIVE">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                          </ui:Target>
                         </ui:ClickImage.Target>
                       </ui:ClickImage>
                     </Sequence>
@@ -264,7 +293,7 @@
                             <x:Boolean x:Key="IsPinned">False</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <ui:SelectItem ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayAfter="1500" DisplayName="Select Item 'ComboBox'" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="SelectItem_1" Item="Text Files (*.TXT)">
+                        <ui:SelectItem ContinueOnError="{x:Null}" DelayBefore="{x:Null}" AlterIfDisabled="True" DelayAfter="1500" DisplayName="Select Item 'ComboBox'" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="SelectItem_1" Item="Text Files (*.TXT)">
                           <ui:SelectItem.Items>
                             <scg:List x:TypeArguments="x:String" Capacity="8">
                               <x:String>All Files (*.*)</x:String>
@@ -276,15 +305,23 @@
                             </scg:List>
                           </ui:SelectItem.Items>
                           <ui:SelectItem.Target>
-                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="e3d952a211281304bcdc8b749302acae" Selector="&lt;wnd ctrlid='1136' /&gt;" WaitForReady="INTERACTIVE" />
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="d628e336-18ba-49fc-a357-c3555585cd29" InformativeScreenshot="e3d952a211281304bcdc8b749302acae" Selector="&lt;wnd ctrlid='1136' /&gt;" WaitForReady="INTERACTIVE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
                           </ui:SelectItem.Target>
                         </ui:SelectItem>
-                        <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" Activate="True" ClickBeforeTyping="False" DelayMS="500" DisplayName="Type Into 'Edit'" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_1" SendWindowMessages="False" SimulateType="False" Text="[&quot;C:\Users\uipath_20\RPA\ABS6-CyclesAlloc\Output\&quot;+&quot;NomeTransazione&quot;+&quot;.txt&quot;]">
+                        <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" Activate="True" AlterIfDisabled="True" ClickBeforeTyping="False" DelayMS="500" DisplayName="Type Into 'Edit'" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_1" SendWindowMessages="False" SimulateType="False" Text="[&quot;C:\Users\uipath_20\RPA\ABS6-CyclesAlloc\Output\&quot;+&quot;NomeTransazione&quot;+&quot;.txt&quot;]">
                           <ui:TypeInto.Target>
-                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="875a3188bd2f75eee9852cb0695a254c" Selector="&lt;wnd ctrlid='1148' /&gt;" WaitForReady="INTERACTIVE" />
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a772bff2-210b-4afb-954f-d72a4bf07000" InformativeScreenshot="875a3188bd2f75eee9852cb0695a254c" Selector="&lt;wnd ctrlid='1148' /&gt;" WaitForReady="INTERACTIVE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
                           </ui:TypeInto.Target>
                         </ui:TypeInto>
-                        <ui:Click DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="2000" DisplayName="Click 'Button'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_4" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                        <ui:Click DelayBefore="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DelayMS="2000" DisplayName="Click 'Button'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_4" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                           <ui:Click.CursorPosition>
                             <ui:CursorPosition Position="Center">
                               <ui:CursorPosition.OffsetX>
@@ -296,7 +333,11 @@
                             </ui:CursorPosition>
                           </ui:Click.CursorPosition>
                           <ui:Click.Target>
-                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="a015cc885af3e120cb87a84da83a01a5" Selector="&lt;wnd ctrlid='1' title='&amp;amp;Open' /&gt;" WaitForReady="INTERACTIVE" />
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="05311012-60eb-4c5b-a8ca-fdf441ca12d8" InformativeScreenshot="a015cc885af3e120cb87a84da83a01a5" Selector="&lt;wnd ctrlid='1' title='&amp;amp;Open' /&gt;" WaitForReady="INTERACTIVE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
                           </ui:Click.Target>
                         </ui:Click>
                       </Sequence>
@@ -319,7 +360,7 @@
                 </sap:WorkflowViewStateService.ViewState>
                 <ui:UiElementExists DisplayName="Element Exists 'saplogon.exe Confirm'" Exists="[ElementExists]" sap:VirtualizedContainerService.HintSize="464,107.2" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
                   <ui:UiElementExists.Target>
-                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="7b9cfa3d8b09932fecb2450816d85ea2" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='Confirm Save As' /&gt;&lt;wnd aaname='Confirm Save As' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Yes' cls='Button' title='&amp;amp;Yes' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6fc63eca-0fb0-4536-8200-7dea54b58a92" InformativeScreenshot="7b9cfa3d8b09932fecb2450816d85ea2" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='Confirm Save As' /&gt;&lt;wnd aaname='Confirm Save As' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Yes' cls='Button' title='&amp;amp;Yes' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
                   </ui:UiElementExists.Target>
                 </ui:UiElementExists>
                 <If Condition="[ElementExists]" sap:VirtualizedContainerService.HintSize="464,327.2" sap2010:WorkflowViewState.IdRef="If_1">
@@ -349,7 +390,7 @@
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <ui:Click DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="500" DisplayName="Click 'Button'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_5" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="True">
+                              <ui:Click DelayBefore="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DelayMS="500" DisplayName="Click 'Button'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_5" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="True">
                                 <ui:Click.CursorPosition>
                                   <ui:CursorPosition Position="Center">
                                     <ui:CursorPosition.OffsetX>
@@ -361,7 +402,11 @@
                                   </ui:CursorPosition>
                                 </ui:Click.CursorPosition>
                                 <ui:Click.Target>
-                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="7b9cfa3d8b09932fecb2450816d85ea2" Selector="&lt;wnd aaname='Confirm Save As' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Yes' cls='Button' title='&amp;amp;Yes' /&gt;" WaitForReady="INTERACTIVE" />
+                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="683be654-160d-4614-bace-b6b7efa269df" InformativeScreenshot="7b9cfa3d8b09932fecb2450816d85ea2" Selector="&lt;wnd aaname='Confirm Save As' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Yes' cls='Button' title='&amp;amp;Yes' /&gt;" WaitForReady="INTERACTIVE">
+                                    <ui:Target.TimeoutMS>
+                                      <InArgument x:TypeArguments="x:Int32" />
+                                    </ui:Target.TimeoutMS>
+                                  </ui:Target>
                                 </ui:Click.Target>
                               </ui:Click>
                             </Sequence>
@@ -400,12 +445,20 @@
                       </sap:WorkflowViewStateService.ViewState>
                       <ui:SendHotkey DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" Activate="True" ClickBeforeTyping="False" DelayMS="1000" DisplayName="Send Hotkey" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,117.6" sap2010:WorkflowViewState.IdRef="SendHotkey_2" Key="f3" KeyModifiers="None" SendWindowMessages="False" SpecialKey="True">
                         <ui:SendHotkey.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" TimeoutMS="{x:Null}" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="00fe59a5-9eec-443c-a1fe-bd98a50304ac" WaitForReady="INTERACTIVE">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                          </ui:Target>
                         </ui:SendHotkey.Target>
                       </ui:SendHotkey>
                       <ui:SendHotkey DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" Activate="True" ClickBeforeTyping="False" DelayMS="1500" DisplayName="Send Hotkey" EmptyField="False" sap:VirtualizedContainerService.HintSize="314.4,117.6" sap2010:WorkflowViewState.IdRef="SendHotkey_3" Key="f3" KeyModifiers="None" SendWindowMessages="False" SpecialKey="True">
                         <ui:SendHotkey.Target>
-                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" TimeoutMS="{x:Null}" WaitForReady="INTERACTIVE" />
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="603ad324-fb3f-4c9d-9040-ac8f29344cf5" WaitForReady="INTERACTIVE">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                          </ui:Target>
                         </ui:SendHotkey.Target>
                       </ui:SendHotkey>
                     </Sequence>
@@ -443,7 +496,7 @@
             </sap:WorkflowViewStateService.ViewState>
             <ui:UiElementExists DisplayName="Element Exists" Exists="[exists]" sap:VirtualizedContainerService.HintSize="314.4,68.8" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
               <ui:UiElementExists.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0e14f35d-efa6-4046-a6b8-a2ec296765be" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
               </ui:UiElementExists.Target>
             </ui:UiElementExists>
             <If Condition="[exists]" sap:VirtualizedContainerService.HintSize="314.4,52.8" sap2010:WorkflowViewState.IdRef="If_2">
@@ -460,12 +513,12 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke RetrieveReport_HTML workflow" sap:VirtualizedContainerService.HintSize="314.4,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="RetrieveReport_HTML.xaml">
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke RetrieveReport_HTML workflow" sap:VirtualizedContainerService.HintSize="314.4,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_1" UnSafe="False" WorkflowFileName="RetrieveReport_HTML.xaml">
                     <ui:InvokeWorkflowFile.Arguments>
                       <scg:Dictionary x:TypeArguments="x:String, Argument" />
                     </ui:InvokeWorkflowFile.Arguments>
                   </ui:InvokeWorkflowFile>
-                  <ui:InvokeWorkflowFile ContinueOnError="{x:Null}" DisplayName="Invoke HTML_TableExtraction workflow" sap:VirtualizedContainerService.HintSize="314.4,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="HTML_TableExtraction.xaml">
+                  <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Invoke HTML_TableExtraction workflow" sap:VirtualizedContainerService.HintSize="314.4,88" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="HTML_TableExtraction.xaml">
                     <ui:InvokeWorkflowFile.Arguments>
                       <scg:Dictionary x:TypeArguments="x:String, Argument" />
                     </ui:InvokeWorkflowFile.Arguments>
@@ -508,7 +561,11 @@
                   </sap:WorkflowViewStateService.ViewState>
                   <ui:CloseApplication DisplayName="Close Application 'saplogon.exe SAP'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_1">
                     <ui:CloseApplication.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="df0ea21da6851ac82e3492063205b343" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon *' /&gt;" WaitForReady="INTERACTIVE" />
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="5d673476-556e-46fc-a162-b7b400ead451" InformativeScreenshot="df0ea21da6851ac82e3492063205b343" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon *' /&gt;" WaitForReady="INTERACTIVE">
+                        <ui:Target.TimeoutMS>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </ui:Target.TimeoutMS>
+                      </ui:Target>
                     </ui:CloseApplication.Target>
                   </ui:CloseApplication>
                 </Sequence>
@@ -540,7 +597,7 @@
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <ui:Click DelayBefore="{x:Null}" ClickType="CLICK_SINGLE" DelayMS="1000" DisplayName="Click 'GuiButton  btn[0]'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_6" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                          <ui:Click DelayBefore="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DelayMS="1000" DisplayName="Click 'GuiButton  btn[0]'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_6" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                             <ui:Click.CursorPosition>
                               <ui:CursorPosition Position="Center">
                                 <ui:CursorPosition.OffsetX>
@@ -552,7 +609,11 @@
                               </ui:CursorPosition>
                             </ui:Click.CursorPosition>
                             <ui:Click.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="e44e1766665eaa23c006761e303b80dc" Selector="&lt;sap id='tbar[0]/btn[0]' /&gt;" WaitForReady="INTERACTIVE" />
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="159a8472-276d-4f2c-8d28-012591df0cda" InformativeScreenshot="e44e1766665eaa23c006761e303b80dc" Selector="&lt;sap id='tbar[0]/btn[0]' /&gt;" WaitForReady="INTERACTIVE">
+                                <ui:Target.TimeoutMS>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:Target.TimeoutMS>
+                              </ui:Target>
                             </ui:Click.Target>
                           </ui:Click>
                         </Sequence>
@@ -594,7 +655,7 @@
                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                             </scg:Dictionary>
                           </sap:WorkflowViewStateService.ViewState>
-                          <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiTitlebar  titl'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_7" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                          <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiTitlebar  titl'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_7" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                             <ui:Click.CursorPosition>
                               <ui:CursorPosition Position="Center">
                                 <ui:CursorPosition.OffsetX>
@@ -606,7 +667,11 @@
                               </ui:CursorPosition>
                             </ui:Click.CursorPosition>
                             <ui:Click.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="7a7ff3a0507a30da4b90d7d78cf9e22a" Selector="&lt;sap id='titl' /&gt;" WaitForReady="INTERACTIVE" />
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="78d9411d-4340-4a29-99b7-623cb4b1d241" InformativeScreenshot="7a7ff3a0507a30da4b90d7d78cf9e22a" Selector="&lt;sap id='titl' /&gt;" WaitForReady="INTERACTIVE">
+                                <ui:Target.TimeoutMS>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:Target.TimeoutMS>
+                              </ui:Target>
                             </ui:Click.Target>
                           </ui:Click>
                         </Sequence>
@@ -644,7 +709,11 @@
                           </sap:WorkflowViewStateService.ViewState>
                           <ui:CloseApplication DisplayName="Close Application 'saplogon.exe Display'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_2">
                             <ui:CloseApplication.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="b43f5ad76cc8e3007f0812ee071328e8" WaitForReady="INTERACTIVE" />
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="4ecbdb18-35b4-41bc-ad61-c455bfe43819" InformativeScreenshot="b43f5ad76cc8e3007f0812ee071328e8" WaitForReady="INTERACTIVE">
+                                <ui:Target.TimeoutMS>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:Target.TimeoutMS>
+                              </ui:Target>
                             </ui:CloseApplication.Target>
                           </ui:CloseApplication>
                         </Sequence>
@@ -668,7 +737,11 @@
             </ui:CommentOut>
             <ui:CloseApplication DisplayName="Close Application 'saplogon.exe Display'" sap:VirtualizedContainerService.HintSize="416,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_3">
               <ui:CloseApplication.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="b43f5ad76cc8e3007f0812ee071328e8" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Display Actual Cost Line Items for Cost Centers' /&gt;" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="b20f7879-f9b6-4874-89ca-7f5874d7e3bc" InformativeScreenshot="b43f5ad76cc8e3007f0812ee071328e8" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Display Actual Cost Line Items for Cost Centers' /&gt;" WaitForReady="INTERACTIVE">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                </ui:Target>
               </ui:CloseApplication.Target>
             </ui:CloseApplication>
           </Sequence>
@@ -739,7 +812,7 @@
                                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
-                                <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiTitlebar  titl'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_8" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                                <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiTitlebar  titl'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_8" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                                   <ui:Click.CursorPosition>
                                     <ui:CursorPosition Position="Center">
                                       <ui:CursorPosition.OffsetX>
@@ -751,10 +824,14 @@
                                     </ui:CursorPosition>
                                   </ui:Click.CursorPosition>
                                   <ui:Click.Target>
-                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="75bee1a1df1994c5872411bda7ba85ec" Selector="&lt;sap id='titl' /&gt;" WaitForReady="INTERACTIVE" />
+                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c0d1de92-addd-4bdd-8af4-25ae1c095b8c" InformativeScreenshot="75bee1a1df1994c5872411bda7ba85ec" Selector="&lt;sap id='titl' /&gt;" WaitForReady="INTERACTIVE">
+                                      <ui:Target.TimeoutMS>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:Target.TimeoutMS>
+                                    </ui:Target>
                                   </ui:Click.Target>
                                 </ui:Click>
-                                <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiTitlebar  titl'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_9" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                                <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiTitlebar  titl'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_9" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                                   <ui:Click.CursorPosition>
                                     <ui:CursorPosition Position="Center">
                                       <ui:CursorPosition.OffsetX>
@@ -766,11 +843,15 @@
                                     </ui:CursorPosition>
                                   </ui:Click.CursorPosition>
                                   <ui:Click.Target>
-                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="c0f8e4bfbcd8253534d33e37fa00fc89" Selector="&lt;sap id='usr/lbl[23,0]' /&gt;" WaitForReady="INTERACTIVE" />
+                                    <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="4d022944-0e42-4279-bfe1-1a3de82e5243" InformativeScreenshot="c0f8e4bfbcd8253534d33e37fa00fc89" Selector="&lt;sap id='usr/lbl[23,0]' /&gt;" WaitForReady="INTERACTIVE">
+                                      <ui:Target.TimeoutMS>
+                                        <InArgument x:TypeArguments="x:Int32" />
+                                      </ui:Target.TimeoutMS>
+                                    </ui:Target>
                                   </ui:Click.Target>
                                 </ui:Click>
                               </Sequence>
-                              <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiLabel ABAP'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_10" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+                              <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DisplayName="Click 'GuiLabel ABAP'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_10" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
                                 <ui:Click.CursorPosition>
                                   <ui:CursorPosition Position="Center">
                                     <ui:CursorPosition.OffsetX>
@@ -782,7 +863,11 @@
                                   </ui:CursorPosition>
                                 </ui:Click.CursorPosition>
                                 <ui:Click.Target>
-                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="373fa92d7439f9299b68f86f3102cb94" Selector="&lt;sap id='usr/lbl[5,9]' /&gt;" WaitForReady="INTERACTIVE" />
+                                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="3d9d73f8-adc2-4fe6-95b0-9045d8e9fc29" InformativeScreenshot="373fa92d7439f9299b68f86f3102cb94" Selector="&lt;sap id='usr/lbl[5,9]' /&gt;" WaitForReady="INTERACTIVE">
+                                    <ui:Target.TimeoutMS>
+                                      <InArgument x:TypeArguments="x:Int32" />
+                                    </ui:Target.TimeoutMS>
+                                  </ui:Target>
                                 </ui:Click.Target>
                               </ui:Click>
                             </Sequence>
@@ -798,7 +883,7 @@
                     </Sequence>
                     <ui:UiElementExists DisplayName="Element Exists 'GuiLabel ABAP'" Exists="[Exists]" sap:VirtualizedContainerService.HintSize="200,52.8" sap2010:WorkflowViewState.IdRef="UiElementExists_3">
                       <ui:UiElementExists.Target>
-                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="c0f8e4bfbcd8253534d33e37fa00fc89" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Runtime Error Long Text' /&gt;&lt;sap id='usr/lbl[23,0]' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="529bc0f0-eba1-4144-b1ec-68990dcf2062" InformativeScreenshot="c0f8e4bfbcd8253534d33e37fa00fc89" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Runtime Error Long Text' /&gt;&lt;sap id='usr/lbl[23,0]' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
                       </ui:UiElementExists.Target>
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -824,7 +909,11 @@
                           <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Warn" Message="[&quot;SAP: ABAP programming error&quot;]" />
                           <ui:CloseApplication DisplayName="Close Application 'saplogon.exe Runtime'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_4">
                             <ui:CloseApplication.Target>
-                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="4aebef343d2a1d5661ee7d0f61dd8410" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Runtime Error Long Text' /&gt;" WaitForReady="INTERACTIVE" />
+                              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8188e0b7-30af-4931-bffc-9b6fe97daedc" InformativeScreenshot="4aebef343d2a1d5661ee7d0f61dd8410" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Runtime Error Long Text' /&gt;" WaitForReady="INTERACTIVE">
+                                <ui:Target.TimeoutMS>
+                                  <InArgument x:TypeArguments="x:Int32" />
+                                </ui:Target.TimeoutMS>
+                              </ui:Target>
                             </ui:CloseApplication.Target>
                           </ui:CloseApplication>
                           <Delay Duration="00:00:30" sap:VirtualizedContainerService.HintSize="314.4,22.4" sap2010:WorkflowViewState.IdRef="Delay_1" />
@@ -842,7 +931,7 @@
               </ui:CommentOut>
               <ui:TextExists DisplayName="Text Exists 'GuiMainWindow  wnd[0]'" FormattedText="False" sap:VirtualizedContainerService.HintSize="653.6,135.2" sap2010:WorkflowViewState.IdRef="TextExists_1" Occurrence="1" Result="[Exists]" Text="ABAP programming error">
                 <ui:TextExists.Target>
-                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" InformativeScreenshot="c0da76560839eb9f808d87b4ca57d25e" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Runtime Error Long Text' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="aafaceab-6502-4310-aef4-479881bf6872" InformativeScreenshot="c0da76560839eb9f808d87b4ca57d25e" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Runtime Error Long Text' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
                 </ui:TextExists.Target>
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -863,7 +952,11 @@
           </Sequence>
           <ui:CloseApplication DisplayName="Close Application 'saplogon.exe Enter'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_5">
             <ui:CloseApplication.Target>
-              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="4625fa1e174c8ce573c8c645c1df76df" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;" WaitForReady="INTERACTIVE" />
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="88baeb55-f8cd-4940-9bc7-58d494450f1f" InformativeScreenshot="4625fa1e174c8ce573c8c645c1df76df" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Enter Manual Cost Allocation' /&gt;" WaitForReady="INTERACTIVE">
+                <ui:Target.TimeoutMS>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:Target.TimeoutMS>
+              </ui:Target>
             </ui:CloseApplication.Target>
           </ui:CloseApplication>
         </Sequence>
@@ -890,9 +983,13 @@
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Type Into 'editable text'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_2" SendWindowMessages="False" SimulateType="False" Text="[&quot;Test A&quot;+Environment.NewLine]">
+            <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" AlterIfDisabled="True" ClickBeforeTyping="False" DisplayName="Type Into 'editable text'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_2" SendWindowMessages="False" SimulateType="False" Text="[&quot;Test A&quot;+Environment.NewLine]">
               <ui:TypeInto.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="1d447741a6654c2aeb4d49696c2a4f62" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;wnd cls='Edit' /&gt;&lt;ctrl role='editable text' /&gt;" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="11a744bd-faaa-4c17-9758-9048c89165b5" InformativeScreenshot="1d447741a6654c2aeb4d49696c2a4f62" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;wnd cls='Edit' /&gt;&lt;ctrl role='editable text' /&gt;" WaitForReady="INTERACTIVE">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                </ui:Target>
               </ui:TypeInto.Target>
             </ui:TypeInto>
             <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="416,225.6" sap2010:WorkflowViewState.IdRef="CommentOut_15">
@@ -907,15 +1004,23 @@
                 </Sequence>
               </ui:CommentOut.Body>
             </ui:CommentOut>
-            <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Type Into 'editable text'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_3" SendWindowMessages="False" SimulateType="False" Text="[&quot;Test B&quot;+Environment.NewLine]">
+            <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" AlterIfDisabled="True" ClickBeforeTyping="False" DisplayName="Type Into 'editable text'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_3" SendWindowMessages="False" SimulateType="False" Text="[&quot;Test B&quot;+Environment.NewLine]">
               <ui:TypeInto.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="1d447741a6654c2aeb4d49696c2a4f62" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;wnd cls='Edit' /&gt;&lt;ctrl role='editable text' /&gt;" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c1a172c5-55b4-4c4a-acc8-e555e5537381" InformativeScreenshot="1d447741a6654c2aeb4d49696c2a4f62" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;wnd cls='Edit' /&gt;&lt;ctrl role='editable text' /&gt;" WaitForReady="INTERACTIVE">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                </ui:Target>
               </ui:TypeInto.Target>
             </ui:TypeInto>
             <Throw Exception="[new exception(&quot;Error B&quot;)]" sap:VirtualizedContainerService.HintSize="416,22.4" sap2010:WorkflowViewState.IdRef="Throw_2" />
-            <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" ClickBeforeTyping="False" DisplayName="Type Into 'editable text'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_4" SendWindowMessages="False" SimulateType="False" Text="[&quot;Test C&quot;+Environment.NewLine]">
+            <ui:TypeInto DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" Activate="True" AlterIfDisabled="True" ClickBeforeTyping="False" DisplayName="Type Into 'editable text'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,135.2" sap2010:WorkflowViewState.IdRef="TypeInto_4" SendWindowMessages="False" SimulateType="False" Text="[&quot;Test C&quot;+Environment.NewLine]">
               <ui:TypeInto.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="1d447741a6654c2aeb4d49696c2a4f62" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;wnd cls='Edit' /&gt;&lt;ctrl role='editable text' /&gt;" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="36f1a1b8-7134-4627-9f20-182a873926ba" InformativeScreenshot="1d447741a6654c2aeb4d49696c2a4f62" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;wnd cls='Edit' /&gt;&lt;ctrl role='editable text' /&gt;" WaitForReady="INTERACTIVE">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                </ui:Target>
               </ui:TypeInto.Target>
             </ui:TypeInto>
             <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="416,288" sap2010:WorkflowViewState.IdRef="CommentOut_14">
@@ -967,10 +1072,10 @@
               </ui:CursorPosition>
             </ui:ClickImage.CursorPosition>
             <ui:ClickImage.Image>
-              <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEAAAAApCAYAAACFki9MAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAOnSURBVGhD7ZnfS1RBFMfvvxH0X/TeSy/9C0H2JBH9ePQhggrC7MFCSDG0FC1QRJRCK6LNl5BUSAklxVZrDdt201VsKX/t6X6nPZfZuefOval7e7g78GFnz5k758xnZyXNWc4XKcnUBEjBJFETIAWTRE2AFEwSNQFjE3OUZJypxRwlmZqA+voLZONR+w36lX3sPYA5YtLao8SsG8ZB+3Lq6uqIoZ1MBaXtZRrub6K2lmteIcwRQw5rTjUOknP2bihYZ+4fhFQ3DLOvqDhUHhUi9n8qSjurtLnSS1cuX/IKYY4YcliDw/WMLYaCdbxvGFLdMMy+oiIKUBKKb4l2vwUKQA5rWIA5WkbmPDwB7nqzjldLR6jLPBsZVfubcbOvqNgF7OWCBbg5tUE1BAh1mebmZrW/GTf7ioonQB/cVGl3JVAAcmqDsgD9wCaeAGFIIqS6TJgA7isK/amJvwImJycVPFQzW6/dHygLwQLcHNZEuQG2oQuw1WVCBZT7soGDq8O7vQffgM2nVCqO04YgADHksCbKDcA42XBaYRu2uoxNgN5XEN7BXc53pCw3oNBHpa0UFTI9PgGIIYc1pgDEfLgDh29KnbCKsNVlbAL0viRw+GMX29XBgfpqYrPECzDHYQXwIU0ggMF7c1RTAF99Pjj37PCnf5Q3wDysztXR4wrMTQnVFMCfvN4r5lW7AebBmbgF4J/gIJ1OV0gAZ9qeWwSsd7ubvaS1z90+AYghhzU+AW4MB5PQReC9OWx1GZsAvS+QmvqgDs2wBBwcYG4XsDlE+aUunwDEkMOaqggQ6jI2AXpf4NAC9t3NsoudPgGIIYc1LIDh4hW4gwWwDGnY6jI2AXpf4PbAG+8rgKuPA39amPdi72emK38d1lGNbAzR6vwDnwDEkMMabAQJNjBsB+dhq8vYBOh9cW/8aWMOARDBeeDob0ywWWa21ScAMb1QKBGHLsCsy9gEmH3hwOfuDyvuv5pWXwmvpzJWAXuFQVqauecTgBhy0jM6+o2KCp6T6jK2X4ej9qXj/M52UhDFbB/NvbvjE4AYctIzOtIBw8BzUt0w/qUvHefjRCMFMTt+i7raG6ij9bpXCHPEkJOeOQqkumEctK/QP4r2PrxJ27knXiHMEZPWHiVm3TAO2lftz+JSMEnU/mtMspIknPXCBsVN9nueBkbG1KuUjxPny9csxU3+xzp1D7xQr1I+Tpz5dIbiJpdfUwLwKuXj5L8IwNWHALxK+fjI0B8oRLBYFkH2GwAAAABJRU5ErkJggg==" />
+              <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" Profile="Basic" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEAAAAApCAYAAACFki9MAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAOnSURBVGhD7ZnfS1RBFMfvvxH0X/TeSy/9C0H2JBH9ePQhggrC7MFCSDG0FC1QRJRCK6LNl5BUSAklxVZrDdt201VsKX/t6X6nPZfZuefOval7e7g78GFnz5k758xnZyXNWc4XKcnUBEjBJFETIAWTRE2AFEwSNQFjE3OUZJypxRwlmZqA+voLZONR+w36lX3sPYA5YtLao8SsG8ZB+3Lq6uqIoZ1MBaXtZRrub6K2lmteIcwRQw5rTjUOknP2bihYZ+4fhFQ3DLOvqDhUHhUi9n8qSjurtLnSS1cuX/IKYY4YcliDw/WMLYaCdbxvGFLdMMy+oiIKUBKKb4l2vwUKQA5rWIA5WkbmPDwB7nqzjldLR6jLPBsZVfubcbOvqNgF7OWCBbg5tUE1BAh1mebmZrW/GTf7ioonQB/cVGl3JVAAcmqDsgD9wCaeAGFIIqS6TJgA7isK/amJvwImJycVPFQzW6/dHygLwQLcHNZEuQG2oQuw1WVCBZT7soGDq8O7vQffgM2nVCqO04YgADHksCbKDcA42XBaYRu2uoxNgN5XEN7BXc53pCw3oNBHpa0UFTI9PgGIIYc1pgDEfLgDh29KnbCKsNVlbAL0viRw+GMX29XBgfpqYrPECzDHYQXwIU0ggMF7c1RTAF99Pjj37PCnf5Q3wDysztXR4wrMTQnVFMCfvN4r5lW7AebBmbgF4J/gIJ1OV0gAZ9qeWwSsd7ubvaS1z90+AYghhzU+AW4MB5PQReC9OWx1GZsAvS+QmvqgDs2wBBwcYG4XsDlE+aUunwDEkMOaqggQ6jI2AXpf4NAC9t3NsoudPgGIIYc1LIDh4hW4gwWwDGnY6jI2AXpf4PbAG+8rgKuPA39amPdi72emK38d1lGNbAzR6vwDnwDEkMMabAQJNjBsB+dhq8vYBOh9cW/8aWMOARDBeeDob0ywWWa21ScAMb1QKBGHLsCsy9gEmH3hwOfuDyvuv5pWXwmvpzJWAXuFQVqauecTgBhy0jM6+o2KCp6T6jK2X4ej9qXj/M52UhDFbB/NvbvjE4AYctIzOtIBw8BzUt0w/qUvHefjRCMFMTt+i7raG6ij9bpXCHPEkJOeOQqkumEctK/QP4r2PrxJ27knXiHMEZPWHiVm3TAO2lftz+JSMEnU/mtMspIknPXCBsVN9nueBkbG1KuUjxPny9csxU3+xzp1D7xQr1I+Tpz5dIbiJpdfUwLwKuXj5L8IwNWHALxK+fjI0B8oRLBYFkH2GwAAAABJRU5ErkJggg==" />
             </ui:ClickImage.Image>
             <ui:ClickImage.Target>
-              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Change Document: Cost Centers: Actual/Plan/Variance' /&gt;" TimeoutMS="4000" WaitForReady="INTERACTIVE" />
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="c2219613-e389-48c5-8577-8e63a15c4a95" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Change Document: Cost Centers: Actual/Plan/Variance' /&gt;" TimeoutMS="4000" WaitForReady="INTERACTIVE" />
             </ui:ClickImage.Target>
           </ui:ClickImage>
         </Sequence>
@@ -1002,10 +1107,10 @@
               </ui:CursorPosition>
             </ui:ClickImage.CursorPosition>
             <ui:ClickImage.Image>
-              <ui:ImageTarget Image="{x:Null}" Accuracy="0.7" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEIAAAApCAYAAACBZ/9xAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAOsSURBVGhD7ZnfSxRRFMfn3wj6L3rvpZf+hSB7koh+PPoQQQVh9mAhpBhaihYoIkqhFdHmS0jqQxEuKbZaa9i6m7uKLeWvPc33Mme4e+fOnavtthD3wIcdz7lzz5mPd/3prRTK5CiTExHgRAQ4EQFORIATEeBEBDgRAU5EgDc1kyZHmry5pTw58k4E4zU3XyBbHnXfoF+5x+HNuEZOt7aWqH2TOMpcXlNTE+mg3WwVlZ0VGh9uo66Oa2FDXCOHGtacah0l7+zdRLBO3T8OXd8k1Lls8EgTVUIOfgoqu2u0tTpIVy5fChviGjnUsAYPOTC1lAjW8b5J6Pomoc5lQ6IIIaP8lmjve6wI1LCGRajRMZEOCUX469U+YS8ZTV/m2cSk2F/Nq3PZYC9iPx8vwq+JzeohQtOXaW9vF/ureXUuG7Qi5ODhKnursSJQE5sFIuQHVwlFaEInRNeXSRLBc9ngnWw5LTbjmJ2dFXCIobZf+194FuNF+DWssTkRppBFmPoyiSKCuUwMp2YEXlvqBEGGKoRDDLT1lCrladrUiEAONayxOREIUz8OU1/GJEKeKw4hwJ9ZoIrQnojSEFW2U1TKDkREIIca1qgikIvgB3pZfQL89bq+jEmEPJcOSDh2sZvO96QETgSLiBuE429F8MOqQASDj9Wopwh+S0AA5gVV3zX4NNTyRKgPLXN18rgA16qMeorgkyDPavft07/5fxCBH+1BJpOpkhE5EboQAxX7/U1f0saX/ogI5FDDmogIP4cH1CELwcdqmPoyJhHyXCA191E8PMMyznQ9F9iL2BqjwnJfRARyqGFNXURo+jImEfJcoGYiDvxNc0u9ERHIoYY1LILhIarwg0WwFF2Y+jImEfJc4PbIm/CtgbcEJHxeXAhzsb+Gy4iBNsdobeFBRARyqGGN2NCXYQJhEsBh6suYRMhz8Wz82cc1REAI1z2+SAKbZuc7IyKQkxsmYhmyCLUvYxKhzoUHP3d/XHD/1XvxVgln8rEWsV8apeUP9yIikENNd4+MfMJswX26vozp13DbuRjvd66XbCjnhij97k5EBHKo6e6R0T1oErhP1zeJw8zFeJ9mWsmG+elb1NfdQj2d18OGuEYONd09tUDXN4mjzHWoP94OPrxJO/knYUNcI6dbW0vUvkkcZS735/wAJyLA/csvwJ2IAK9Y2qRGklsv0MjElHjV1f8V3nqhSI2k8KNI/SMvxOvXb7mG4WXX8tRI8oUNIQKvC5lsg8jSHxCG3PbYrcXhAAAAAElFTkSuQmCC" />
+              <ui:ImageTarget Image="{x:Null}" Accuracy="0.7" Profile="Basic" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAAEIAAAApCAYAAACBZ/9xAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAOsSURBVGhD7ZnfSxRRFMfn3wj6L3rvpZf+hSB7koh+PPoQQQVh9mAhpBhaihYoIkqhFdHmS0jqQxEuKbZaa9i6m7uKLeWvPc33Mme4e+fOnavtthD3wIcdz7lzz5mPd/3prRTK5CiTExHgRAQ4EQFORIATEeBEBDgRAU5EgDc1kyZHmry5pTw58k4E4zU3XyBbHnXfoF+5x+HNuEZOt7aWqH2TOMpcXlNTE+mg3WwVlZ0VGh9uo66Oa2FDXCOHGtacah0l7+zdRLBO3T8OXd8k1Lls8EgTVUIOfgoqu2u0tTpIVy5fChviGjnUsAYPOTC1lAjW8b5J6Pomoc5lQ6IIIaP8lmjve6wI1LCGRajRMZEOCUX469U+YS8ZTV/m2cSk2F/Nq3PZYC9iPx8vwq+JzeohQtOXaW9vF/ureXUuG7Qi5ODhKnursSJQE5sFIuQHVwlFaEInRNeXSRLBc9ngnWw5LTbjmJ2dFXCIobZf+194FuNF+DWssTkRppBFmPoyiSKCuUwMp2YEXlvqBEGGKoRDDLT1lCrladrUiEAONayxOREIUz8OU1/GJEKeKw4hwJ9ZoIrQnojSEFW2U1TKDkREIIca1qgikIvgB3pZfQL89bq+jEmEPJcOSDh2sZvO96QETgSLiBuE429F8MOqQASDj9Wopwh+S0AA5gVV3zX4NNTyRKgPLXN18rgA16qMeorgkyDPavft07/5fxCBH+1BJpOpkhE5EboQAxX7/U1f0saX/ogI5FDDmogIP4cH1CELwcdqmPoyJhHyXCA191E8PMMyznQ9F9iL2BqjwnJfRARyqGFNXURo+jImEfJcoGYiDvxNc0u9ERHIoYY1LILhIarwg0WwFF2Y+jImEfJc4PbIm/CtgbcEJHxeXAhzsb+Gy4iBNsdobeFBRARyqGGN2NCXYQJhEsBh6suYRMhz8Wz82cc1REAI1z2+SAKbZuc7IyKQkxsmYhmyCLUvYxKhzoUHP3d/XHD/1XvxVgln8rEWsV8apeUP9yIikENNd4+MfMJswX26vozp13DbuRjvd66XbCjnhij97k5EBHKo6e6R0T1oErhP1zeJw8zFeJ9mWsmG+elb1NfdQj2d18OGuEYONd09tUDXN4mjzHWoP94OPrxJO/knYUNcI6dbW0vUvkkcZS735/wAJyLA/csvwJ2IAK9Y2qRGklsv0MjElHjV1f8V3nqhSI2k8KNI/SMvxOvXb7mG4WXX8tRI8oUNIQKvC5lsg8jSHxCG3PbYrcXhAAAAAElFTkSuQmCC" />
             </ui:ClickImage.Image>
             <ui:ClickImage.Target>
-              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Change Document: Cost Centers: Actual/Plan/Variance' /&gt;" TimeoutMS="4000" WaitForReady="INTERACTIVE" />
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="e20607c7-6ef8-4ac8-bdae-b43f62d2b059" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Change Document: Cost Centers: Actual/Plan/Variance' /&gt;" TimeoutMS="4000" WaitForReady="INTERACTIVE" />
             </ui:ClickImage.Target>
           </ui:ClickImage>
           <Sequence DisplayName="Choise Export attachment" sap:VirtualizedContainerService.HintSize="314.4,52.8" sap2010:WorkflowViewState.IdRef="Sequence_52">
@@ -1015,7 +1120,7 @@
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BTN_RIGHT' Cost Center: Actual/Plan/Variance" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_11" KeyModifiers="None" MouseButton="BTN_RIGHT" SendWindowMessages="False" SimulateClick="False">
+            <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DisplayName="Click 'BTN_RIGHT' Cost Center: Actual/Plan/Variance" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_11" KeyModifiers="None" MouseButton="BTN_RIGHT" SendWindowMessages="False" SimulateClick="False">
               <ui:Click.CursorPosition>
                 <ui:CursorPosition Position="Center">
                   <ui:CursorPosition.OffsetX>
@@ -1027,10 +1132,14 @@
                 </ui:CursorPosition>
               </ui:Click.CursorPosition>
               <ui:Click.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="74aecc86c8be71a3993984b95c17393a" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Change Document: Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap colName='OBJDES' id='usr/tabsSO33_TAB1/tabpTAB4/ssubSUB1:SAPLSO33:1400/cntlATT_GRID_CONTROL/shellcont/shell' tableRow='0' /&gt;" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="cbfa78b5-2ac3-4aaa-82bb-b9d3c1046f5b" InformativeScreenshot="74aecc86c8be71a3993984b95c17393a" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Change Document: Cost Centers: Actual/Plan/Variance' /&gt;&lt;sap colName='OBJDES' id='usr/tabsSO33_TAB1/tabpTAB4/ssubSUB1:SAPLSO33:1400/cntlATT_GRID_CONTROL/shellcont/shell' tableRow='0' /&gt;" WaitForReady="INTERACTIVE">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                </ui:Target>
               </ui:Click.Target>
             </ui:Click>
-            <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BTN_LEFT' Export attachment" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_12" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
+            <ui:Click DelayBefore="{x:Null}" DelayMS="{x:Null}" AlterIfDisabled="True" ClickType="CLICK_SINGLE" DisplayName="Click 'BTN_LEFT' Export attachment" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="Click_12" KeyModifiers="None" MouseButton="BTN_LEFT" SendWindowMessages="False" SimulateClick="False">
               <ui:Click.CursorPosition>
                 <ui:CursorPosition Position="Center">
                   <ui:CursorPosition.OffsetX>
@@ -1042,7 +1151,11 @@
                 </ui:CursorPosition>
               </ui:Click.CursorPosition>
               <ui:Click.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="3a435c245cf64978a8f624820e53fda3" Selector="&lt;wnd app='saplogon.exe' cls='#32768' /&gt;&lt;ctrl name='Context' role='popup menu' /&gt;&lt;ctrl automationid='1' /&gt;" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="88c857a6-157b-4165-9fb9-3ef2fd8e2343" InformativeScreenshot="3a435c245cf64978a8f624820e53fda3" Selector="&lt;wnd app='saplogon.exe' cls='#32768' /&gt;&lt;ctrl name='Context' role='popup menu' /&gt;&lt;ctrl automationid='1' /&gt;" WaitForReady="INTERACTIVE">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                </ui:Target>
               </ui:Click.Target>
             </ui:Click>
           </Sequence>
@@ -1075,7 +1188,7 @@
             </sap:WorkflowViewStateService.ViewState>
             <ui:UiElementExists DisplayName="Element Exists: SAP GUI" Exists="[exists]" sap:VirtualizedContainerService.HintSize="676,68.8" sap2010:WorkflowViewState.IdRef="UiElementExists_4">
               <ui:UiElementExists.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='*' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="71cbd9d5-3230-40a1-82e6-b362e09b4172" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='*' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
               </ui:UiElementExists.Target>
             </ui:UiElementExists>
             <If Condition="[exists]" sap:VirtualizedContainerService.HintSize="676,576.8" sap2010:WorkflowViewState.IdRef="If_5">
@@ -1089,7 +1202,11 @@
                   <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="314.4,92.8" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Chiusura SAP GUI ... &quot;]" />
                   <ui:CloseApplication sap2010:Annotation.AnnotationText="B.M.&#xA;Close SAP GUI" DisplayName="Close Application 'saplogon.exe Runtime'" sap:VirtualizedContainerService.HintSize="314.4,107.2" sap2010:WorkflowViewState.IdRef="CloseApplication_6">
                     <ui:CloseApplication.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" TimeoutMS="{x:Null}" InformativeScreenshot="4aebef343d2a1d5661ee7d0f61dd8410" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='*' /&gt;" WaitForReady="INTERACTIVE" />
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="40fbdb7d-ba49-4f31-8109-fd4de5f6fe04" InformativeScreenshot="4aebef343d2a1d5661ee7d0f61dd8410" Selector="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='*' /&gt;" WaitForReady="INTERACTIVE">
+                        <ui:Target.TimeoutMS>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </ui:Target.TimeoutMS>
+                      </ui:Target>
                     </ui:CloseApplication.Target>
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -1138,7 +1255,7 @@
                 <x:Boolean x:Key="IsPinned">False</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:ExcelApplicationScope Password="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="414.4,455.2" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_1" WorkbookPath="C:\Test\RPA\uipath_20\ABS6-CyclesAlloc\Summary_202106.xlsx">
+            <ui:ExcelApplicationScope Password="{x:Null}" DisplayName="Excel Application Scope" sap:VirtualizedContainerService.HintSize="414.4,455.2" sap2010:WorkflowViewState.IdRef="ExcelApplicationScope_1" InstanceCachePeriod="3000" WorkbookPath="C:\Test\RPA\uipath_20\ABS6-CyclesAlloc\Summary_202106.xlsx">
               <ui:ExcelApplicationScope.Body>
                 <ActivityAction x:TypeArguments="ui:WorkbookApplication">
                   <ActivityAction.Argument>
@@ -1211,7 +1328,7 @@
             </sap:WorkflowViewStateService.ViewState>
             <ui:WaitUiElementAppear ContinueOnError="True" DisplayName="Find Element" FoundElement="[FoundEle]" sap:VirtualizedContainerService.HintSize="314.4,68.8" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_2" WaitActive="False" WaitVisible="False">
               <ui:WaitUiElementAppear.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;ctrl automationid='MenuBar' idx='1' name='Application' role='menu bar' /&gt;&lt;ctrl name='Format' role='menu item' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="61243813-69d0-48ff-9c32-5c2c3817e02b" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;ctrl automationid='MenuBar' idx='1' name='Application' role='menu bar' /&gt;&lt;ctrl name='Format' role='menu item' /&gt;" TimeoutMS="3000" WaitForReady="INTERACTIVE" />
               </ui:WaitUiElementAppear.Target>
             </ui:WaitUiElementAppear>
           </Sequence>
@@ -1228,7 +1345,7 @@
             </sap:WorkflowViewStateService.ViewState>
             <ui:WaitUiElementAppear ContinueOnError="True" DisplayName="Find Element" FoundElement="[FoundEle]" sap:VirtualizedContainerService.HintSize="464,68.8" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1" WaitActive="False" WaitVisible="False">
               <ui:WaitUiElementAppear.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;ctrl automationid='MenuBar' idx='1' name='Application' role='menu bar' /&gt;&lt;ctrl name='Format' role='menu item' /&gt;&#xD;&#xA;" TimeoutMS="5000" WaitForReady="INTERACTIVE" />
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7bc4e58b-bb10-49b6-909a-e9fb2d65c190" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;ctrl automationid='MenuBar' idx='1' name='Application' role='menu bar' /&gt;&lt;ctrl name='Format' role='menu item' /&gt;&#xA;" TimeoutMS="5000" WaitForReady="INTERACTIVE" />
               </ui:WaitUiElementAppear.Target>
             </ui:WaitUiElementAppear>
             <If Condition="[FoundEle.ToString = &quot;UiPath.Core.UiElement&quot;]" sap:VirtualizedContainerService.HintSize="464,209.6" sap2010:WorkflowViewState.IdRef="If_7">
@@ -1310,7 +1427,7 @@
                     </sap:WorkflowViewStateService.ViewState>
                     <ui:WaitUiElementAppear ContinueOnError="True" DisplayName="Find Element" FoundElement="[FoundEle]" sap:VirtualizedContainerService.HintSize="464,68.8" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_3" WaitActive="False" WaitVisible="False">
                       <ui:WaitUiElementAppear.Target>
-                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;ctrl automationid='MenuBar' idx='1' name='Application' role='menu bar' /&gt;&lt;ctrl name='Format' role='menu item' /&gt;&#xA;" TimeoutMS="[60000*Delay]" WaitForReady="INTERACTIVE" />
+                        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="1dd55612-5690-45d8-9c86-73e2a129dedd" Selector="&lt;wnd app='notepad.exe' cls='Notepad' title='Untitled - Notepad' /&gt;&lt;ctrl automationid='MenuBar' idx='1' name='Application' role='menu bar' /&gt;&lt;ctrl name='Format' role='menu item' /&gt;&#xA;" TimeoutMS="[60000*Delay]" WaitForReady="INTERACTIVE" />
                       </ui:WaitUiElementAppear.Target>
                     </ui:WaitUiElementAppear>
                     <If Condition="[FoundEle.ToString = &quot;UiPath.Core.UiElement&quot;]" sap:VirtualizedContainerService.HintSize="464,209.6" sap2010:WorkflowViewState.IdRef="If_8">
@@ -1395,10 +1512,10 @@
       </ui:CommentOut>
       <If Condition="[Out_Result]" sap:VirtualizedContainerService.HintSize="653.6,209.6" sap2010:WorkflowViewState.IdRef="If_6">
         <If.Then>
-          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" Buttons="Ok" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Elemento trovato&quot;]" TopMost="True" />
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" Buttons="Ok" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Elemento trovato&quot;]" TopMost="True" />
         </If.Then>
         <If.Else>
-          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" Buttons="Ok" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;Timed out after &quot;+Delay.ToString+&quot; minutes waiting for Statistical Posting data&quot;]" TopMost="True" />
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" Buttons="Ok" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="314.4,60" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;Timed out after &quot;+Delay.ToString+&quot; minutes waiting for Statistical Posting data&quot;]" TopMost="True" />
         </If.Else>
       </If>
     </Sequence>
