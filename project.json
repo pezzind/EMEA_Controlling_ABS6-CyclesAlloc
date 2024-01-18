@@ -3,10 +3,10 @@
   "description": "Transactional Process",
   "main": "Main.xaml",
   "dependencies": {
-    "UiPath.Excel.Activities": "[2.17.0-preview]",
-    "UiPath.Mail.Activities": "[1.18.2]",
-    "UiPath.MicrosoftOffice365.Activities": "[2.0.1]",
-    "UiPath.PDF.Activities": "3.12.0-preview",
+    "UiPath.Excel.Activities": "[2.22.3]",
+    "UiPath.Mail.Activities": "[1.21.1]",
+    "UiPath.MicrosoftOffice365.Activities": "[2.4.3]",
+    "UiPath.PDF.Activities": "3.16.0",
     "UiPath.System.Activities": "[23.10.3]",
     "UiPath.UIAutomation.Activities": "[23.10.8]",
     "UiPath.WebAPI.Activities": "1.18.0"
@@ -15,7 +15,7 @@
   "entitiesStores": [],
   "schemaVersion": "4.0",
   "studioVersion": "22.4.3.0",
-  "projectVersion": "3.0.5",
+  "projectVersion": "3.0.6",
   "runtimeOptions": {
     "autoDispose": false,
     "netFrameworkLazyLoading": false,
